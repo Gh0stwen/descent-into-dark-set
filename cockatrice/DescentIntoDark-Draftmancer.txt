@@ -1,0 +1,4154 @@
+[Settings]
+{
+ "name": "Descent Into Dark",
+ "boostersPerPlayer": 3,
+ "withReplacement": true,
+ "layouts": {
+  "Rare": {
+   "weight": 7,
+   "slots": {
+    "Common": 10,
+    "Uncommon": 3,
+    "Land": 1,
+    "Rare": 1
+   }
+  },
+  "Mythic": {
+   "weight": 1,
+   "slots": {
+    "Common": 10,
+    "Uncommon": 3,
+    "Land": 1,
+    "Mythic": 1
+   }
+  }
+ }
+}
+[CustomCards]
+[
+ {
+  "name": "Baruva",
+  "mana_cost": "{2}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Bird"
+  ],
+  "oracle_text": "Baruva enters the battlefield with a limb counter on it.\nBaruva has flying as long as it has a limb counter on it.\nWhenever Baruva is dealt damage, remove a limb counter from it.",
+  "power": "3",
+  "toughness": "2",
+  "image": "https://mtg.design/i/mfvx37.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "1",
+  "rarity": "common"
+ },
+ {
+  "name": "Baruvis",
+  "mana_cost": "{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Bird"
+  ],
+  "oracle_text": "Defender\nWhen Baruvis dies, put a 1/1 white Bird creature token with flying named Baruvi onto the battlefield.",
+  "power": "0",
+  "toughness": "2",
+  "image": "https://mtg.design/i/gotv46.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "2",
+  "rarity": "common",
+  "related_cards": [
+   {
+    "name": "Baruvi",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Bird"
+    ],
+    "oracle_text": "Flying",
+    "power": "1",
+    "toughness": "1",
+    "image": "https://mtg.design/i/cabk70.jpg"
+   }
+  ]
+ },
+ {
+  "name": "David Bunch",
+  "mana_cost": "{1}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human"
+  ],
+  "oracle_text": "{2}, {T}: Choose one — You gain 2 life; or remove a -1/-1 counter from target creature.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://mtg.design/i/nkra37.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "3",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Duhrin of the Cemetery",
+  "mana_cost": "{2}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human"
+  ],
+  "oracle_text": "When Duhrin enters the battlefield, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle your library.\n{2}{W}: Return Duhrin to its owner's hand.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/bzgb14.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "4",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Expedition Soldier",
+  "mana_cost": "{1}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Human",
+   "Soldier"
+  ],
+  "oracle_text": "As long as Expedition Soldier has a -1/-1 counter on it, it gets +2/+2 and is a black Zombie Soldier.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/iyhi40.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "5",
+  "rarity": "common"
+ },
+ {
+  "name": "Forest Fruit",
+  "mana_cost": "{1}{W}",
+  "type": "Instant",
+  "oracle_text": "You gain 4 life. If you have 5 or less life, you gain 8 life instead.",
+  "image": "https://mtg.design/i/uidt08.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "6",
+  "rarity": "common"
+ },
+ {
+  "name": "Forest Root",
+  "mana_cost": "{1}{W}",
+  "type": "Instant",
+  "oracle_text": "Exile target enchantment. Remove a -1/-1 counter from each creature you control.",
+  "image": "https://mtg.design/i/rect11.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "7",
+  "rarity": "common"
+ },
+ {
+  "name": "Gale Lardo",
+  "mana_cost": "{2}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Insect"
+  ],
+  "oracle_text": "{1}{W}, {T}: Tap target creature.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://mtg.design/i/owtn79.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "8",
+  "rarity": "common"
+ },
+ {
+  "name": "Gale Moldor",
+  "mana_cost": "{3}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Homunculus"
+  ],
+  "oracle_text": "Whenever Gale Moldor attacks, other attacking creatures get +1/+0 until end of turn.",
+  "power": "2",
+  "toughness": "4",
+  "image": "https://mtg.design/i/mogl42.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "9",
+  "rarity": "common"
+ },
+ {
+  "name": "Genean",
+  "mana_cost": "{1}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Ooze"
+  ],
+  "oracle_text": "Whenever a -1/-1 counter is put on Genean, target opponent gains control of it.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://mtg.design/i/hfej25.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "10",
+  "rarity": "common"
+ },
+ {
+  "name": "Invoke Lightning",
+  "mana_cost": "{3}{W}",
+  "type": "Sorcery",
+  "oracle_text": "Invoke Lightning deals 1 damage to each creature. It deals 5 damage instead to each creature with a -1/-1 counter on it.",
+  "image": "https://mtg.design/i/mqjz09.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "11",
+  "rarity": "rare"
+ },
+ {
+  "name": "King Lucien IV",
+  "mana_cost": "{3}{W}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Noble"
+  ],
+  "oracle_text": "Other creatures you control get +1/+1 for each artifact you control.\nAt the beginning of your upkeep, you lose 2 life for each artifact you control.",
+  "power": "3",
+  "toughness": "4",
+  "image": "https://mtg.design/i/ftyn16.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "12",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Lynn and Sharyl",
+  "mana_cost": "{1}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human"
+  ],
+  "oracle_text": "{1}, {T}, Sacrifice an artifact: You gain 4 life and draw a card.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://mtg.design/i/bhug83.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "13",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Mira Lardo",
+  "mana_cost": "{2}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Insect"
+  ],
+  "oracle_text": "{T}: Mira Lardo deals 1 damage to target attacking creature.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://mtg.design/i/rsjf11.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "14",
+  "rarity": "common"
+ },
+ {
+  "name": "Nega-Moldor",
+  "mana_cost": "{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Homunculus"
+  ],
+  "oracle_text": "Whenever Nega-Moldor and a creature with greater power attack, Nega-Moldor gets +1/+1 until end of turn.",
+  "power": "1",
+  "toughness": "1",
+  "image": "https://mtg.design/i/katd14.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "15",
+  "rarity": "common"
+ },
+ {
+  "name": "Nega-Moldori",
+  "mana_cost": "{1}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Homunculus"
+  ],
+  "oracle_text": "Nega-Moldori can't attack or block alone.\nWhenever Nega-Moldori becomes blocked, it deals 1 damage to each creature blocking it.",
+  "power": "3",
+  "toughness": "2",
+  "image": "https://mtg.design/i/yqgv19.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "16",
+  "rarity": "common"
+ },
+ {
+  "name": "Pestis",
+  "mana_cost": "{2}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Cleric"
+  ],
+  "oracle_text": "Pestis can't attack.\nWhenever a creature attacks you, its controller loses 1 life and you gain 1 life.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://mtg.design/i/xeui33.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "17",
+  "rarity": "common"
+ },
+ {
+  "name": "Prince Devian",
+  "mana_cost": "{2}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Noble"
+  ],
+  "oracle_text": "If one or more -1/-1 counters would be placed on another creature you control, they're placed on Prince Devian instead.",
+  "power": "2",
+  "toughness": "4",
+  "image": "https://mtg.design/i/flqn06.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "18",
+  "rarity": "rare"
+ },
+ {
+  "name": "Quidol Moldor",
+  "mana_cost": "{3}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Homunculus"
+  ],
+  "oracle_text": "Defender\n{2}, Sacrifice another creature: Quidol Moldor gets +4/+0 and loses defender until end of turn.",
+  "power": "2",
+  "toughness": "7",
+  "image": "https://mtg.design/i/kjdr19.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "19",
+  "rarity": "rare"
+ },
+ {
+  "name": "Ramirez Martin",
+  "mana_cost": "{2}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Soldier"
+  ],
+  "oracle_text": "When Ramirez Martin enters the battlefield, you may search your library for an Equipment card with converted mana cost 3 or less, reveal it, put it into your hand, then shuffle your library.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/plof41.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "20",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Sealed Alive",
+  "mana_cost": "{1}{W}",
+  "type": "Enchantment",
+  "oracle_text": "When Sealed Alive enters the battlefield, exile target creature until Sealed Alive leaves the battlefield.\n{3}: Put a crack counter on Sealed Alive. Then if it has three or more crack counters on it, sacrifice it. Only the exiled card's owner may activate this ability.",
+  "image": "https://mtg.design/i/cewg94.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "21",
+  "rarity": "rare"
+ },
+ {
+  "name": "Spears of Retribution",
+  "mana_cost": "{1}{W}",
+  "type": "Instant",
+  "oracle_text": "Destroy target attacking creature with power 3 or less. You gain 2 life.",
+  "image": "https://mtg.design/i/reqm08.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "22",
+  "rarity": "common"
+ },
+ {
+  "name": "Spheres of Judgment",
+  "mana_cost": "{2}{W}",
+  "type": "Instant",
+  "oracle_text": "Spheres of Judgment deals 2 damage to each of up to three target attacking or blocking creatures.",
+  "image": "https://mtg.design/i/hhws13.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "23",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Stone Guardian",
+  "mana_cost": "{3}{W}",
+  "type": "Artifact Creature",
+  "subtypes": [
+   "Construct"
+  ],
+  "oracle_text": "Defender, first strike",
+  "power": "3",
+  "toughness": "5",
+  "image": "https://mtg.design/i/uvyw24.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "24",
+  "rarity": "common"
+ },
+ {
+  "name": "The Old Man",
+  "mana_cost": "{2}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human"
+  ],
+  "oracle_text": "When The Old Man enters the battlefield, exile target creature an opponent controls until The Old Man leaves the battlefield. That player draws a card.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://mtg.design/i/aepo13.jpg",
+  "colors": [
+   "W"
+  ],
+  "set": "did",
+  "collector_number": "25",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Birash",
+  "mana_cost": "{1}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Fish"
+  ],
+  "oracle_text": "Birash enters the battlefield with two time counters on it.\nAt the beginning of your upkeep, remove a time counter from Birash.\nBirash can't be blocked as long as it has no time counters on it.",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://mtg.design/i/ggmt89.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "26",
+  "rarity": "common"
+ },
+ {
+  "name": "Dark Protrusion",
+  "mana_cost": "{2}{U}",
+  "type": "Enchantment",
+  "oracle_text": "Instant and sorcery spells your opponents cast cost {1} more to cast.\n{2}{U}, Sacrifice Dark Protrusion: Counter target instant or sorcery spell.",
+  "image": "https://mtg.design/i/rmli17.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "27",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Endure Fire",
+  "mana_cost": "{U}",
+  "type": "Instant",
+  "oracle_text": "Target creature gains protection from red until end of turn.\nDraw a card.",
+  "image": "https://mtg.design/i/mtpn88.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "28",
+  "rarity": "common"
+ },
+ {
+  "name": "Falt",
+  "mana_cost": "{3}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Spirit"
+  ],
+  "oracle_text": "Flying\nWhenever Falt deals combat damage to a player, that player can't cast instant or sorcery spells during his or her next turn.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/mlim30.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "29",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Faltis",
+  "mana_cost": "{1}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Spirit"
+  ],
+  "oracle_text": "Flying\n{U}, {T}: Target creature attacks this turn if able.",
+  "power": "1",
+  "toughness": "2",
+  "image": "https://mtg.design/i/dbff93.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "30",
+  "rarity": "common"
+ },
+ {
+  "name": "Gale Birash",
+  "mana_cost": "{3}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Fish"
+  ],
+  "oracle_text": "Gale Birash enters the battlefield with a limb counter on it.\nIf damage would be dealt to Gale Birash while it has a limb counter on it, prevent that damage and remove a limb counter from it.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://mtg.design/i/xjjf92.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "31",
+  "rarity": "common"
+ },
+ {
+  "name": "Gale Falt",
+  "mana_cost": "{2}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Spirit"
+  ],
+  "oracle_text": "{1}{U}: Exile Gale Falt. Return it to the battlefield under its owner's control at the beginning of the next end step.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/ufis32.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "32",
+  "rarity": "common"
+ },
+ {
+  "name": "Gil Gardia",
+  "mana_cost": "{4}{U}",
+  "type": "Artifact Creature",
+  "subtypes": [
+   "Construct"
+  ],
+  "oracle_text": "Flying\nWhen Gil Gardia enters the battlefield, tap up to two target creatures.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://mtg.design/i/uvfs53.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "33",
+  "rarity": "common"
+ },
+ {
+  "name": "Hydrosphere",
+  "mana_cost": "{1}{U}",
+  "type": "Instant",
+  "oracle_text": "Attacking creatures get -2/-0 until end of turn.\nDraw a card.",
+  "image": "https://mtg.design/i/skbl47.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "34",
+  "rarity": "common"
+ },
+ {
+  "name": "Ice Clad",
+  "mana_cost": "{1}{U}",
+  "type": "Instant",
+  "oracle_text": "If target creature is untapped, tap it, and it doesn't untap during its controller's next untap step. If it's tapped, Ice Clad deals 3 damage to it instead.",
+  "image": "https://mtg.design/i/aalb55.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "35",
+  "rarity": "common"
+ },
+ {
+  "name": "Ice Golem",
+  "mana_cost": "{3}{U}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Golem"
+  ],
+  "oracle_text": "Flash\nWhen Ice Golem enters the battlefield, tap target creature. It doesn't untap during its controller's next untap step.",
+  "power": "3",
+  "toughness": "4",
+  "image": "https://mtg.design/i/imlg18.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "36",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "JaMarc Neeley",
+  "mana_cost": "{1}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human"
+  ],
+  "oracle_text": "{4}: Draw a card. Any player may activate this ability.\nWhenever an opponent activates an ability of JaMarc Neeley, you draw a card.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://mtg.design/i/lrxg97.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "37",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Lofis",
+  "mana_cost": "{1}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Salamander"
+  ],
+  "oracle_text": "Defender\n{T}, Discard a card: Draw a card.",
+  "power": "0",
+  "toughness": "1",
+  "image": "https://mtg.design/i/bdky69.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "38",
+  "rarity": "common"
+ },
+ {
+  "name": "Makara",
+  "mana_cost": "{3}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Merfolk"
+  ],
+  "oracle_text": "Flash\nWhen Makara enters the battlefield, up to one target creature gets -3/-0 until end of turn.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://mtg.design/i/dfhz84.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "39",
+  "rarity": "common"
+ },
+ {
+  "name": "Mista, Shrine Storyteller",
+  "mana_cost": "{2}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Folk",
+   "Wizard"
+  ],
+  "oracle_text": "At the beginning of your upkeep, put a story counter on Mista, then scry X, where X is the number of story counters on it.\n{U}, Remove four story counters from Mista: Draw three cards.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://mtg.design/i/lxdw09.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "40",
+  "rarity": "rare"
+ },
+ {
+  "name": "Quidol Falt",
+  "mana_cost": "{4}{U}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Spirit"
+  ],
+  "oracle_text": "Flying\nWhen Quidol Falt enters the battlefield, put a 1/1 blue Spirit creature token with flying named Nega-Falt onto the battlefield for each creature card in your graveyard, up to a maximum of five.\n{U}, Tap two untapped Spirits you control: Counter target noncreature spell unless its controller pays {2}.",
+  "power": "4",
+  "toughness": "5",
+  "image": "https://mtg.design/i/ecol40.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "41",
+  "rarity": "mythic",
+  "related_cards": [
+   {
+    "name": "Nega-Falt",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Spirit"
+    ],
+    "oracle_text": "Flying",
+    "power": "1",
+    "toughness": "1",
+    "image": "https://mtg.design/i/byes60.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Sea Fangs",
+  "mana_cost": "{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Fish"
+  ],
+  "oracle_text": "Sea Fangs gets +1/+0 for each other Fish you control, up to a maximum of +3/+0.\nA deck can have any number of cards named Sea Fangs.",
+  "power": "1",
+  "toughness": "1",
+  "image": "https://mtg.design/i/txjl63.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "42",
+  "rarity": "common"
+ },
+ {
+  "name": "Shane, Ancient City Researcher",
+  "mana_cost": "{2}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Wizard"
+  ],
+  "oracle_text": "{X}{1}{U}, {T}: Exile target instant or sorcery card with converted mana cost X from your graveyard. Copy that card. You may cast the copy without paying its mana cost. Activate this ability only any time you could cast a sorcery.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://mtg.design/i/pwvn20.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "43",
+  "rarity": "rare"
+ },
+ {
+  "name": "Sol",
+  "mana_cost": "{2}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Jellyfish"
+  ],
+  "oracle_text": "Whenever Sol blocks a creature, return that creature to its owner's hand at end of combat.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://mtg.design/i/suwf17.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "44",
+  "rarity": "common"
+ },
+ {
+  "name": "Sol Gardia",
+  "mana_cost": "{2}{U}",
+  "type": "Artifact Creature",
+  "subtypes": [
+   "Construct"
+  ],
+  "oracle_text": "Flying\nWhenever Sol Gardia blocks a creature, that creature doesn't untap during its controller's next untap step.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://mtg.design/i/falr73.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "45",
+  "rarity": "common"
+ },
+ {
+  "name": "Symbol of Passage",
+  "mana_cost": "{1}{U}",
+  "type": "Instant",
+  "oracle_text": "Exile target creature you control. Return it to the battlefield under its owner's control at the beginning of the next end step.\nDraw a card.",
+  "image": "https://mtg.design/i/ilyw72.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "46",
+  "rarity": "common"
+ },
+ {
+  "name": "The Fog Breather",
+  "mana_cost": "{4}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Horror"
+  ],
+  "oracle_text": "Defender\nWhenever a creature attacks you, its controller flips a coin. If he or she loses the flip, remove that creature from combat.",
+  "power": "0",
+  "toughness": "7",
+  "image": "https://mtg.design/i/tfsa49.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "47",
+  "rarity": "rare"
+ },
+ {
+  "name": "Vortex",
+  "mana_cost": "{5}{U}{U}",
+  "type": "Sorcery",
+  "oracle_text": "Return all creatures your opponents control to their owners' hands.",
+  "image": "https://mtg.design/i/qaiq95.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "48",
+  "rarity": "rare"
+ },
+ {
+  "name": "Watcher's Gaze",
+  "mana_cost": "{2}{U}{U}",
+  "type": "Instant",
+  "oracle_text": "Counter target spell. Tap all lands its controller controls.",
+  "image": "https://mtg.design/i/vwva78.jpg",
+  "colors": [
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "49",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Dark Knight",
+  "mana_cost": "{2}{B}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Knight"
+  ],
+  "oracle_text": "Whenever Dark Knight attacks, the untapped creature defending player controls with the greatest power blocks it this turn if able. If two or more creatures are tied, that player chooses one of them. Other creatures can't block Dark Knight this turn.\nWhenever a creature dealt damage by Dark Knight this turn dies, put a +1/+1 counter on Dark Knight.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/uolx64.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "50",
+  "rarity": "rare"
+ },
+ {
+  "name": "Dark Puppet",
+  "mana_cost": "{2}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Zombie"
+  ],
+  "oracle_text": "As long as you control another creature named Dark Puppet, Dark Puppet gets +2/+2.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/vlhy36.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "51",
+  "rarity": "common"
+ },
+ {
+  "name": "Dark Soldier",
+  "mana_cost": "{2}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Demon",
+   "Soldier"
+  ],
+  "oracle_text": "Haste\nDark Soldier can't block.",
+  "power": "3",
+  "toughness": "2",
+  "image": "https://mtg.design/i/xxoa87.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "52",
+  "rarity": "common"
+ },
+ {
+  "name": "Dark Succubus",
+  "mana_cost": "{4}{B}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "When Dark Succubus enters the battlefield, you may Darken 3. If you do, put three 2/2 black Demon Archer creature tokens with reach named Dark Archer onto the battlefield. (Put three -1/-1 counters on a creature you control to Darken 3.)",
+  "power": "5",
+  "toughness": "5",
+  "image": "https://mtg.design/i/aebd15.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "53",
+  "rarity": "rare",
+  "related_cards": [
+   {
+    "name": "Dark Archer",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Demon",
+     "Archer"
+    ],
+    "oracle_text": "Reach",
+    "power": "2",
+    "toughness": "2",
+    "image": "https://mtg.design/i/zlrd32.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Drifting Death",
+  "mana_cost": "{1}{B}",
+  "type": "Sorcery",
+  "oracle_text": "Up to two target creatures each get -1/-1 until end of turn and can't block this turn.",
+  "image": "https://mtg.design/i/ptwv19.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "54",
+  "rarity": "common"
+ },
+ {
+  "name": "Eclipse",
+  "mana_cost": "{1}{B}",
+  "type": "Instant",
+  "oracle_text": "Target creature gets -2/-2 until end of turn. You may Darken 2. If you do, that creature gets an additional -4/-4 until end of turn. (Put two -1/-1 counters on a creature you control to Darken 2.)",
+  "image": "https://mtg.design/i/nydq83.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "55",
+  "rarity": "common"
+ },
+ {
+  "name": "Expedition Archer",
+  "mana_cost": "{2}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Human",
+   "Archer"
+  ],
+  "oracle_text": "Whenever another creature you control becomes blocked, you may have Expedition Archer deal 1 damage to target creature blocking it.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/dwtg64.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "56",
+  "rarity": "common"
+ },
+ {
+  "name": "Gale Mandas",
+  "mana_cost": "{3}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant"
+  ],
+  "oracle_text": "Gale Mandas enters the battlefield with a limb counter on it.\nGale Mandas gets +3/+0 as long as it has a limb counter on it.\nWhenever Gale Mandas is dealt damage, remove a limb counter from it.",
+  "power": "2",
+  "toughness": "4",
+  "image": "https://mtg.design/i/kchr23.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "57",
+  "rarity": "common"
+ },
+ {
+  "name": "Garpis",
+  "mana_cost": "{1}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant"
+  ],
+  "oracle_text": "Whenever another creature dies, if Garpis is in your graveyard, you may pay {2}. If you do, return Garpis to your hand.",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://mtg.design/i/foqx26.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "58",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Malice",
+  "mana_cost": "{2}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Spirit"
+  ],
+  "oracle_text": "Flying\nWhenever Malice and at least two other creatures attack, target creature defending player controls gets -1/-1 until end of turn.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/ifxl14.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "59",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Mandas",
+  "mana_cost": "{3}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant"
+  ],
+  "oracle_text": "Whenever Mandas attacks, it gets +3/+0 until end of turn.\nWhenever Mandas blocks, it gets +0/+3 until end of turn.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/ajxf74.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "60",
+  "rarity": "common"
+ },
+ {
+  "name": "Mutant Biomass",
+  "mana_cost": "{2}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant",
+   "Horror"
+  ],
+  "oracle_text": "Flash\nDeathtouch",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://mtg.design/i/aflp43.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "61",
+  "rarity": "common"
+ },
+ {
+  "name": "Mutant Crawler",
+  "mana_cost": "{3}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant",
+   "Horror"
+  ],
+  "oracle_text": "When Mutant Crawler enters the battlefield, each other creature without flying gets -1/-1 until end of turn.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://mtg.design/i/wcaf40.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "62",
+  "rarity": "common"
+ },
+ {
+  "name": "Mutant Wall",
+  "mana_cost": "{1}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant",
+   "Wall"
+  ],
+  "oracle_text": "Defender\nWhenever Mutant Wall blocks a creature, put a -1/-1 counter on that creature.",
+  "power": "0",
+  "toughness": "4",
+  "image": "https://mtg.design/i/djgr89.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "63",
+  "rarity": "common"
+ },
+ {
+  "name": "Onyx Demon",
+  "mana_cost": "{4}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "When Onyx Demon enters the battlefield, target opponent Darkens 1. (He or she puts a -1/-1 counter on a creature he or she controls.)",
+  "power": "4",
+  "toughness": "3",
+  "image": "https://mtg.design/i/owam51.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "64",
+  "rarity": "common"
+ },
+ {
+  "name": "Para-Garp",
+  "mana_cost": "{1}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant"
+  ],
+  "oracle_text": "Para-Garp can't attack or block unless you control a Plant.",
+  "power": "4",
+  "toughness": "3",
+  "image": "https://mtg.design/i/gvcr19.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "65",
+  "rarity": "common"
+ },
+ {
+  "name": "Para-Mandas",
+  "mana_cost": "{3}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant"
+  ],
+  "oracle_text": "Para-Mandas can't attack or block unless you control a Plant.",
+  "power": "6",
+  "toughness": "5",
+  "image": "https://mtg.design/i/eyvq36.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "66",
+  "rarity": "common"
+ },
+ {
+  "name": "Phagos",
+  "mana_cost": "{2}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Insect"
+  ],
+  "oracle_text": "When Phagos enters the battlefield, you may exile target creature card from a graveyard. If you do, put a 2/2 black Zombie creature token named Living Dead onto the battlefield.",
+  "power": "1",
+  "toughness": "1",
+  "image": "https://mtg.design/i/hptx99.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "67",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "Living Dead",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Zombie"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "image": "https://mtg.design/i/qeon61.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Reckless Strength",
+  "mana_cost": "{B}",
+  "type": "Instant",
+  "oracle_text": "Target creature gets +4/+2 until end of turn. You can't cast other spells this turn.",
+  "image": "https://mtg.design/i/gtyg05.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "68",
+  "rarity": "common"
+ },
+ {
+  "name": "Shadow Skin",
+  "mana_cost": "{B}",
+  "type": "Instant",
+  "oracle_text": "Target creature gets -1/-0 until end of turn and can't be blocked this turn.",
+  "image": "https://mtg.design/i/vhxo30.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "69",
+  "rarity": "common"
+ },
+ {
+  "name": "Solgand",
+  "mana_cost": "{4}{B}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Mutant"
+  ],
+  "oracle_text": "Trample\nAt the beginning of your upkeep, sacrifice another creature. If you can't, put three -1/-1 counters on Solgand.",
+  "power": "8",
+  "toughness": "8",
+  "image": "https://mtg.design/i/dlru76.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "70",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Swallowed by the Dark",
+  "mana_cost": "{2}{B}{B}",
+  "type": "Sorcery",
+  "oracle_text": "Darken 3. When that creature dies this turn, return it to the battlefield under your control with three +1/+1 counters on it. It's a black Avatar in addition to its other colors and types. (Put three -1/-1 counters on a creature you control to Darken 3.)",
+  "image": "https://mtg.design/i/jotb66.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "71",
+  "rarity": "rare"
+ },
+ {
+  "name": "The Cloaked Stranger",
+  "mana_cost": "{2}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human"
+  ],
+  "oracle_text": "When The Cloaked Stranger enters the battlefield, you may have target opponent draw a card. If you do, that player Darkens 2. (He or she puts two -1/-1 counters on a creature he or she controls.)",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/zrxs61.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "72",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "The Wise One",
+  "mana_cost": "{2}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Cleric"
+  ],
+  "oracle_text": "At the beginning of each player's upkeep, that player may sacrifice a creature. If he or she does, that player draws two cards. If that player is an opponent, you draw a card.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://mtg.design/i/zzug26.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "73",
+  "rarity": "rare"
+ },
+ {
+  "name": "Zastari, Thief of a Thousand Keys",
+  "mana_cost": "{2}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Skeleton",
+   "Rogue"
+  ],
+  "oracle_text": "When Zastari dies, you may search your library for a land or artifact card, reveal it, put it into your hand, then shuffle your library.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/soeh85.jpg",
+  "colors": [
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "74",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Burning Lizard",
+  "mana_cost": "{2}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Lizard"
+  ],
+  "oracle_text": "Haste\nWhenever Burning Lizard attacks alone, it gets +2/+0 until end of turn.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/mfij10.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "75",
+  "rarity": "common"
+ },
+ {
+  "name": "Conquest of the Spear",
+  "mana_cost": "{2}{R}",
+  "type": "Enchantment",
+  "oracle_text": "At the beginning of combat on your turn, you may sacrifice a creature. If you do, creatures you control get +1/+0 and gain trample until end of turn.",
+  "image": "https://mtg.design/i/aqtx74.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "76",
+  "rarity": "rare"
+ },
+ {
+  "name": "Del Gardia",
+  "mana_cost": "{2}{R}",
+  "type": "Artifact Creature",
+  "subtypes": [
+   "Construct"
+  ],
+  "oracle_text": "Flying\nSacrifice Del Gardia: Del Gardia deals 2 damage to target creature.",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://mtg.design/i/cnks95.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "77",
+  "rarity": "common"
+ },
+ {
+  "name": "Dismembering Shot",
+  "mana_cost": "{1}{R}",
+  "type": "Instant",
+  "oracle_text": "Dismembering Shot deals 2 damage to target creature. If you control a Firearm, Dismembering Shot deals 4 damage to that creature instead.",
+  "image": "https://mtg.design/i/rukd52.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "78",
+  "rarity": "common"
+ },
+ {
+  "name": "Exploding Chest",
+  "mana_cost": "{1}{R}",
+  "type": "Sorcery",
+  "oracle_text": "Target opponent may draw a card. If he or she does, Exploding Chest deals 5 damage to that player. If he or she doesn't, you draw two cards.",
+  "image": "https://mtg.design/i/ppwc88.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "79",
+  "rarity": "common"
+ },
+ {
+  "name": "Fire Genie",
+  "mana_cost": "{4}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Djinn"
+  ],
+  "oracle_text": "Whenever Fire Genie attacks, put a 2/1 red Elemental creature token named Infernal Spawn onto the battlefield tapped and attacking. Sacrifice that token at end of combat.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/jeci40.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "80",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "Infernal Spawn",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Elemental"
+    ],
+    "power": "2",
+    "toughness": "1",
+    "image": "https://mtg.design/i/klrt58.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Flame Breath",
+  "mana_cost": "{1}{R}",
+  "type": "Instant",
+  "oracle_text": "Buyback {4} (You may pay an additional {4} as you cast this spell. If you do, put this card into your hand as it resolves.)\nFlame Breath deals 2 damage to target creature.",
+  "image": "https://mtg.design/i/tosw05.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "81",
+  "rarity": "common"
+ },
+ {
+  "name": "Flame Strike",
+  "mana_cost": "{2}{R}",
+  "type": "Instant",
+  "oracle_text": "Flame Strike deals 5 damage to target creature with power 4 or greater.",
+  "image": "https://mtg.design/i/zvqa84.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "82",
+  "rarity": "common"
+ },
+ {
+  "name": "Fool's Fruit",
+  "mana_cost": "{1}{R}",
+  "type": "Sorcery",
+  "oracle_text": "Put a +1/+1 counter on target creature. It gains haste and first strike until end of turn.",
+  "image": "https://mtg.design/i/hypc09.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "83",
+  "rarity": "common"
+ },
+ {
+  "name": "Gale Gardia",
+  "mana_cost": "{2}{R}",
+  "type": "Artifact Creature",
+  "subtypes": [
+   "Construct"
+  ],
+  "oracle_text": "Flying\nWhenever Gale Gardia attacks, you may have it get +2/+0 and lose flying until end of turn.",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://mtg.design/i/tujg34.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "84",
+  "rarity": "common"
+ },
+ {
+  "name": "Garp",
+  "mana_cost": "{1}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant"
+  ],
+  "oracle_text": "Haste\nWhen Garp attacks, return it to its owner's hand at end of combat.",
+  "power": "3",
+  "toughness": "1",
+  "image": "https://mtg.design/i/omvi49.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "85",
+  "rarity": "common"
+ },
+ {
+  "name": "Heladin Crumbles",
+  "mana_cost": "{4}{R}{R}",
+  "type": "Enchantment",
+  "oracle_text": "At the beginning of each opponent's upkeep, that player sacrifices the permanent he or she controls with the greatest converted mana cost. If two or more permanents are tied, that player chooses one of them.",
+  "image": "https://mtg.design/i/kwlo77.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "86",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Infernal Hound",
+  "mana_cost": "{3}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Hound"
+  ],
+  "oracle_text": "Double strike",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/qqyu41.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "87",
+  "rarity": "common"
+ },
+ {
+  "name": "Lava Bird",
+  "mana_cost": "{4}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Bird",
+   "Dragon"
+  ],
+  "oracle_text": "Flying\nWhen Lava Bird enters the battlefield, it deals 1 damage to each of up to two target creatures.",
+  "power": "3",
+  "toughness": "2",
+  "image": "https://mtg.design/i/ntkc01.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "88",
+  "rarity": "common"
+ },
+ {
+  "name": "Lord of Forgotten Flames",
+  "mana_cost": "{3}{R}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Elemental"
+  ],
+  "oracle_text": "Haste, double strike\nWhenever Lord of Forgotten Flames attacks, it deals 1 damage to target creature.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://mtg.design/i/svei88.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "89",
+  "rarity": "rare"
+ },
+ {
+  "name": "Magma Spewer",
+  "mana_cost": "{3}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Wall"
+  ],
+  "oracle_text": "Defender\nAt the beginning of your end step, Magma Spewer deals 1 damage to each opponent.",
+  "power": "0",
+  "toughness": "4",
+  "image": "https://mtg.design/i/rvfz24.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "90",
+  "rarity": "common"
+ },
+ {
+  "name": "Master Fadin",
+  "mana_cost": "{3}{R}",
+  "type": "Artifact Creature",
+  "subtypes": [
+   "Wall"
+  ],
+  "oracle_text": "Defender\nWhen Master Fadin enters the battlefield, put two 0/2 red Wall artifact creature tokens named Fadin with defender and \"{T}: This creature deals 1 damage to target attacking creature\" onto the battlefield.\nWhen Master Fadin leaves the battlefield, sacrifice those tokens.",
+  "power": "0",
+  "toughness": "4",
+  "image": "https://mtg.design/i/wlbe23.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "91",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "Fadin",
+    "mana_cost": "",
+    "type": "Token Artifact Creature",
+    "subtypes": [
+     "Wall"
+    ],
+    "oracle_text": "Defender\n{T}: Fadin deals 1 damage to target attacking creature.",
+    "power": "0",
+    "toughness": "2",
+    "image": "https://mtg.design/i/mfmz40.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Meteor Cascade",
+  "mana_cost": "{3}{R}",
+  "type": "Sorcery",
+  "oracle_text": "Choose three creatures at random. Meteor Cascade deals 4 damage to each of them.",
+  "image": "https://mtg.design/i/xljh95.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "92",
+  "rarity": "rare"
+ },
+ {
+  "name": "Mira Moldori",
+  "mana_cost": "{4}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Homunculus"
+  ],
+  "oracle_text": "When Mira Moldori enters the battlefield, it deals 2 damage to each of up to two target creatures.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://mtg.design/i/kgcw63.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "93",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Quidol Garp",
+  "mana_cost": "{3}{R}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Mutant"
+  ],
+  "oracle_text": "Trample\nQuidol Garp enters the battlefield with two limb counters on it.\nQuidol Garp gets +2/+0 for each limb counter on it. Whenever it's dealt damage, remove a limb counter from it.",
+  "power": "4",
+  "toughness": "5",
+  "image": "https://mtg.design/i/gqpw38.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "94",
+  "rarity": "rare"
+ },
+ {
+  "name": "Rising Lava",
+  "mana_cost": "{2}{R}",
+  "type": "Sorcery",
+  "oracle_text": "Rising Lava deals 1 damage to each creature without flying. Those creatures can't block this turn.",
+  "image": "https://mtg.design/i/krpd90.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "95",
+  "rarity": "common"
+ },
+ {
+  "name": "Scarring Flame",
+  "mana_cost": "{3}{R}",
+  "type": "Sorcery",
+  "oracle_text": "Scarring Flame deals 3 damage to target creature.\nRebound (If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)",
+  "image": "https://mtg.design/i/pwdz30.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "96",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Slasher",
+  "mana_cost": "{2}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "When Slasher enters the battlefield, target creature can't block this turn.",
+  "power": "3",
+  "toughness": "2",
+  "image": "https://mtg.design/i/ezqs20.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "97",
+  "rarity": "common"
+ },
+ {
+  "name": "Volcannon",
+  "mana_cost": "{2}{R}{R}",
+  "type": "Sorcery",
+  "oracle_text": "Volcannon deals 4 damage to target creature. When that creature dies this turn, Volcannon deals 2 damage to each other creature.",
+  "image": "https://mtg.design/i/qagm51.jpg",
+  "colors": [
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "98",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Acid Crawler",
+  "mana_cost": "{3}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Lizard"
+  ],
+  "oracle_text": "Whenever Acid Crawler becomes blocked or deals combat damage to a player, destroy target artifact defending player controls.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://mtg.design/i/xwhc91.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "99",
+  "rarity": "common"
+ },
+ {
+  "name": "Blocking Vines",
+  "mana_cost": "{1}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Plant",
+   "Wall"
+  ],
+  "oracle_text": "Defender\nBlocking Vines can block an additional creature each combat.",
+  "power": "0",
+  "toughness": "5",
+  "image": "https://mtg.design/i/fsdu18.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "100",
+  "rarity": "common"
+ },
+ {
+  "name": "Dragon Flower",
+  "mana_cost": "{2}{G}",
+  "type": "Instant",
+  "oracle_text": "Destroy target artifact or enchantment. Remove all -1/-1 counters from up to one target creature.",
+  "image": "https://mtg.design/i/ojgs64.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "101",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Egg-Crazed Expeditioner",
+  "mana_cost": "{1}{G}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Knight"
+  ],
+  "oracle_text": "At the beginning of your upkeep, you may put an egg counter on Egg-Crazed Expeditioner.\nSacrifice an Egg: Put two egg counters on Egg-Crazed Expeditioner.\nAs long as it has three or more egg counters on it, it gets +3/+3, is a Snake in addition to its other types, and attacks each turn if able.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/ngim91.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "102",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Forest Dew",
+  "mana_cost": "{G}",
+  "type": "Instant",
+  "oracle_text": "Untap target creature. It gets +2/+2 until end of turn.",
+  "image": "https://mtg.design/i/gfdm94.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "103",
+  "rarity": "common"
+ },
+ {
+  "name": "Forest Golem",
+  "mana_cost": "{3}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Plant",
+   "Golem"
+  ],
+  "oracle_text": "Trample\nForest Golem enters the battlefield tapped and doesn't untap during your untap step.\nWhenever you cast another green spell, untap Forest Golem.",
+  "power": "6",
+  "toughness": "6",
+  "image": "https://mtg.design/i/mfvl68.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "104",
+  "rarity": "rare"
+ },
+ {
+  "name": "Gale Parapherm",
+  "mana_cost": "{3}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Plant"
+  ],
+  "oracle_text": "Reach\nOther Plants you control get +1/+1.",
+  "power": "2",
+  "toughness": "5",
+  "image": "https://mtg.design/i/jkmg17.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "105",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Gale Varm",
+  "mana_cost": "{4}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Worm"
+  ],
+  "oracle_text": "Trample\nWither (This deals damage to creatures in the form of -1/-1 counters.)",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/yhuc01.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "106",
+  "rarity": "common"
+ },
+ {
+  "name": "Grundam",
+  "mana_cost": "{4}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Lizard"
+  ],
+  "oracle_text": "When Grundam enters the battlefield, you may have it fight target creature an opponent controls.",
+  "power": "3",
+  "toughness": "4",
+  "image": "https://mtg.design/i/vguq92.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "107",
+  "rarity": "common"
+ },
+ {
+  "name": "Lardo",
+  "mana_cost": "{2}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Insect"
+  ],
+  "oracle_text": "When Lardo enters the battlefield, you may search your library for a basic land card or a card named Insect Area, reveal it, put it into your hand, then shuffle your library.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/hslf51.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "108",
+  "rarity": "common"
+ },
+ {
+  "name": "Mi Grundam",
+  "mana_cost": "{2}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Lizard"
+  ],
+  "oracle_text": "As long as it's not your turn, Mi Grundam gets +2/+2.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://mtg.design/i/ljbs39.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "109",
+  "rarity": "common"
+ },
+ {
+  "name": "Migale Grundam",
+  "mana_cost": "{3}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Lizard"
+  ],
+  "oracle_text": "Whenever a creature deals combat damage to you, Migale Grundam fights that creature.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/mzux38.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "110",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Para-Lardo",
+  "mana_cost": "{2}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Insect"
+  ],
+  "oracle_text": "Reach\nPara-Lardo can't attack or block unless you control a Plant.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/gyte27.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "111",
+  "rarity": "common"
+ },
+ {
+  "name": "Para-Moldor",
+  "mana_cost": "{1}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Homunculus"
+  ],
+  "oracle_text": "When Para-Moldor enters the battlefield, tap target creature.\nPara-Moldor can't attack or block unless you control a Plant.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://mtg.design/i/gytc12.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "112",
+  "rarity": "common"
+ },
+ {
+  "name": "Parapherm",
+  "mana_cost": "{1}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Plant"
+  ],
+  "oracle_text": "Defender, reach\n{1}{G}: Regenerate Parapherm.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://mtg.design/i/pixc49.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "113",
+  "rarity": "common"
+ },
+ {
+  "name": "Roots Seal the Shrine",
+  "mana_cost": "{1}{G}",
+  "type": "Enchantment",
+  "oracle_text": "When Roots Seal the Shrine enters the battlefield, choose target creature you control and target creature an opponent controls.\nAt the beginning of each upkeep, if both chosen creatures are on the battlefield, they fight each other. Otherwise, sacrifice Roots Seal the Shrine.",
+  "image": "https://mtg.design/i/dwkx40.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "114",
+  "rarity": "rare"
+ },
+ {
+  "name": "Strange Egg",
+  "mana_cost": "{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Egg"
+  ],
+  "oracle_text": "{2}{G}, Sacrifice an Egg: Put a 3/3 green Snake creature token onto the battlefield. Activate this ability only any time you could cast a sorcery.",
+  "power": "0",
+  "toughness": "1",
+  "image": "https://mtg.design/i/fmcz89.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "115",
+  "rarity": "common",
+  "related_cards": [
+   {
+    "name": "Snake",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Snake"
+    ],
+    "power": "3",
+    "toughness": "3",
+    "image": "https://mtg.design/i/goek94.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Temple Spider",
+  "mana_cost": "{3}{G}{G}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Spider"
+  ],
+  "oracle_text": "Reach\nAt the beginning of your upkeep, put a web counter on target creature an opponent controls.\nCreatures with web counters on them can't block.",
+  "power": "4",
+  "toughness": "6",
+  "image": "https://mtg.design/i/jinv87.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "116",
+  "rarity": "rare"
+ },
+ {
+  "name": "The Seed Departs",
+  "mana_cost": "{4}{G}{G}",
+  "type": "Sorcery",
+  "oracle_text": "Exile target creature you control and put three time counters on it. It gains suspend. Then destroy all other creatures. (At the beginning of its owner's upkeep, remove a time counter from it. When the last is removed, that player casts it without paying its mana cost. It has haste.)",
+  "image": "https://mtg.design/i/nvgn12.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "117",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Varmis",
+  "mana_cost": "{2}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Worm"
+  ],
+  "oracle_text": "Varmis has hexproof as long as it's untapped.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://mtg.design/i/lfbk39.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "118",
+  "rarity": "common"
+ },
+ {
+  "name": "Widda Archer",
+  "mana_cost": "{2}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Snake",
+   "Archer"
+  ],
+  "oracle_text": "Reach\nWhenever Widda Archer deals damage to a creature, tap that creature. It doesn't untap during its controller's next untap step.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://mtg.design/i/vydf17.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "119",
+  "rarity": "common"
+ },
+ {
+  "name": "Widda Warrior",
+  "mana_cost": "{1}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Snake",
+   "Warrior"
+  ],
+  "oracle_text": "If a source would deal damage to Widda Warrior, prevent 1 of that damage.",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://mtg.design/i/ycls78.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "120",
+  "rarity": "common"
+ },
+ {
+  "name": "Wigale Lardo",
+  "mana_cost": "{4}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Insect"
+  ],
+  "oracle_text": "Wigale Lardo enters the battlefield with a limb counter on it.\nAs long as Wigale Lardo has a limb counter on it, it has flying. Otherwise, it has trample.\nWhenever Wigale Lardo is dealt damage, remove a limb counter from it.",
+  "power": "3",
+  "toughness": "4",
+  "image": "https://mtg.design/i/tkem58.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "121",
+  "rarity": "common"
+ },
+ {
+  "name": "Wise Man's Fruit",
+  "mana_cost": "{1}{G}",
+  "type": "Enchantment",
+  "subtypes": [
+   "Aura"
+  ],
+  "oracle_text": "Enchant land\nWhenever enchanted land is tapped for mana, its controller adds one mana of any color to his or her mana pool (in addition to the mana the land produces).",
+  "image": "https://mtg.design/i/wykt89.jpg",
+  "colors": [
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "122",
+  "rarity": "common"
+ },
+ {
+  "name": "Aeaine Vigil",
+  "mana_cost": "{W}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Folk",
+   "Cleric"
+  ],
+  "oracle_text": "At the beginning of your end step, untap another target creature you control and remove a -1/-1 counter from it.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://mtg.design/i/jpiu06.jpg",
+  "colors": [
+   "W",
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "123",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Ancient King",
+  "mana_cost": "{3}{W}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Skeleton"
+  ],
+  "oracle_text": "{2}: Put a 1/1 black Skeleton creature token named High Skeleton onto the battlefield. Activate this ability only if you control fewer than six Skeleton tokens.",
+  "power": "4",
+  "toughness": "5",
+  "image": "https://mtg.design/i/majv19.jpg",
+  "colors": [
+   "W",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "124",
+  "rarity": "rare",
+  "related_cards": [
+   {
+    "name": "High Skeleton",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Skeleton"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "image": "https://mtg.design/i/fmkg08.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Black Dragon's Theft",
+  "mana_cost": "{3}{U}{B}",
+  "type": "Sorcery",
+  "oracle_text": "Gain control of target land an opponent controls. Put a -1/-1 counter on each creature that player controls.",
+  "image": "https://mtg.design/i/ipgy17.jpg",
+  "colors": [
+   "U",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "125",
+  "rarity": "rare"
+ },
+ {
+  "name": "Brutal Giant",
+  "mana_cost": "{2}{R}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Giant"
+  ],
+  "oracle_text": "Whenever Brutal Giant attacks or blocks, it deals 1 damage to target creature.",
+  "power": "4",
+  "toughness": "3",
+  "image": "https://mtg.design/i/yfwd46.jpg",
+  "colors": [
+   "R",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "126",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Chad Breshears",
+  "mana_cost": "{1}{U}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Rogue"
+  ],
+  "oracle_text": "{2}, {T}: Exchange control of target artifact you control and target artifact or creature an opponent controls with equal or lesser converted mana cost.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/caap08.jpg",
+  "colors": [
+   "U",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "127",
+  "rarity": "rare"
+ },
+ {
+  "name": "Crystal Armor",
+  "mana_cost": "{1}{R}{W}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "When Crystal Armor enters the battlefield, attach it to target creature you control.\nEquipped creature gets +2/+2.\nEquip {3}",
+  "image": "https://mtg.design/i/hcbs59.jpg",
+  "colors": [
+   "W",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "128",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Dark Matter",
+  "mana_cost": "{1}{B}{R}",
+  "type": "Sorcery",
+  "oracle_text": "When you cast Dark Matter, you may Darken 2. If you do, copy it twice. You may choose new targets for the copies.\nDark Matter deals 2 damage to target creature or player.",
+  "image": "https://mtg.design/i/zfyl23.jpg",
+  "colors": [
+   "B",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "129",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Dark Sorcerer",
+  "mana_cost": "{2}{U}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Wizard"
+  ],
+  "oracle_text": "{1}, {T}: Darken 1. (Put a -1/-1 counter on a creature you control.)\nWhenever you Darken, draw a card.",
+  "power": "2",
+  "toughness": "4",
+  "image": "https://mtg.design/i/tafr76.jpg",
+  "colors": [
+   "U",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "130",
+  "rarity": "rare"
+ },
+ {
+  "name": "Earth King",
+  "mana_cost": "{3}{R}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Dwarf"
+  ],
+  "oracle_text": "Whenever Earth King attacks, it deals 2 damage to each other creature without flying.",
+  "power": "5",
+  "toughness": "5",
+  "image": "https://mtg.design/i/kmps37.jpg",
+  "colors": [
+   "W",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "131",
+  "rarity": "rare"
+ },
+ {
+  "name": "Earth Leech",
+  "mana_cost": "{1}{B}{G}",
+  "type": "Enchantment",
+  "oracle_text": "Whenever a creature without flying attacks, put a -1/-1 counter on it.",
+  "image": "https://mtg.design/i/skyz41.jpg",
+  "colors": [
+   "B",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "132",
+  "rarity": "rare"
+ },
+ {
+  "name": "Gale Garp",
+  "mana_cost": "{2}{B}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Mutant"
+  ],
+  "oracle_text": "Other attacking Mutants you control get +1/+0.\n{1}, {T}: Gale Garp deals 1 damage to target creature.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/frqa45.jpg",
+  "colors": [
+   "B",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "133",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Giant Leader",
+  "mana_cost": "{3}{R}{G}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Giant"
+  ],
+  "oracle_text": "Trample\nGiants you control with -1/-1 counters on them have double strike.",
+  "power": "5",
+  "toughness": "5",
+  "image": "https://mtg.design/i/nety83.jpg",
+  "colors": [
+   "R",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "134",
+  "rarity": "rare"
+ },
+ {
+  "name": "Greater Demon",
+  "mana_cost": "{3}{B}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "Greater Demon can't be the target of instant or sorcery spells.\nWhen Greater Demon enters the battlefield, you may Darken 1. If you do, target opponent Darkens 2. (To Darken, a player puts that many -1/-1 counters on a creature he or she controls.)",
+  "power": "5",
+  "toughness": "4",
+  "image": "https://mtg.design/i/zyzi94.jpg",
+  "colors": [
+   "B",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "135",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Harmurah Forgefist",
+  "mana_cost": "{1}{R}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Dwarf",
+   "Artificer"
+  ],
+  "oracle_text": "Equipped creatures you control get +1/+1.\nWhenever an Equipment you control is put into your graveyard from the battlefield, return it to your hand.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://mtg.design/i/bpsw49.jpg",
+  "colors": [
+   "W",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "136",
+  "rarity": "rare"
+ },
+ {
+  "name": "Hunter's Eyes",
+  "mana_cost": "{1}{B}{G}",
+  "type": "Enchantment",
+  "oracle_text": "Whenever a creature an opponent controls attacks, put a prey counter on it.\nWhenever a creature with a prey counter on it dies, draw a card.\n{3}{G}: Target creature you control fights target creature with a prey counter on it.",
+  "image": "https://mtg.design/i/doif06.jpg",
+  "colors": [
+   "B",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "137",
+  "rarity": "rare"
+ },
+ {
+  "name": "Lardo Nest",
+  "mana_cost": "{1}{G}{W}",
+  "type": "Enchantment",
+  "oracle_text": "At the beginning of your end step, if a creature entered the battlefield under your control this turn, put a 1/1 green Insect creature token named Lardis onto the battlefield.",
+  "image": "https://mtg.design/i/ggjn02.jpg",
+  "colors": [
+   "W",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "138",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "Lardis",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Insect"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "image": "https://mtg.design/i/cgun98.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Lee Maynor",
+  "mana_cost": "{1}{W}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Soldier"
+  ],
+  "oracle_text": "Lee Maynor enters the battlefield with two -1/-1 counters on it.\nLee Maynor can't have more than two -1/-1 counters on it.",
+  "power": "5",
+  "toughness": "5",
+  "image": "https://mtg.design/i/ptek99.jpg",
+  "colors": [
+   "W",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "139",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Lof, Tower Ferryman",
+  "mana_cost": "{1}{U}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Salamander"
+  ],
+  "oracle_text": "{3}, {T}: Exile target creature you control. Return it to the battlefield under its owner's control at the beginning of the next end step.",
+  "power": "1",
+  "toughness": "5",
+  "image": "https://mtg.design/i/zotf57.jpg",
+  "colors": [
+   "U",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "140",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Lord Myu",
+  "mana_cost": "{2}{W}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Folk",
+   "Knight"
+  ],
+  "oracle_text": "Other creatures you control get +1/+1.\nWhen Lord Myu dies, put a -1/-1 counter on each creature you control.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/zqqt18.jpg",
+  "colors": [
+   "W",
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "141",
+  "rarity": "rare"
+ },
+ {
+  "name": "Lost Thoughts",
+  "mana_cost": "{1}{U}{B}",
+  "type": "Sorcery",
+  "oracle_text": "Put the top four cards of your library into your graveyard. Then return a creature card from your graveyard to your hand. You may Darken 1. If you do, return another creature card from your graveyard to your hand. (Put a -1/-1 counter on a creature you control to Darken 1.)",
+  "image": "https://mtg.design/i/uvzm02.jpg",
+  "colors": [
+   "U",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "142",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Lulufon",
+  "mana_cost": "{2}{B}{G}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Perfected",
+   "Being"
+  ],
+  "oracle_text": "Lulufon can't be sacrificed and can't have -1/-1 counters placed on it.\nAt the beginning of combat on your turn, another target creature you control gets +2/+2 and gains trample until end of turn. It attacks this turn if able.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/mveb92.jpg",
+  "colors": [
+   "B",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "143",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Lulufon, Perfected Being",
+  "mana_cost": "{2}{B}{G}{U}",
+  "type": "Planeswalker",
+  "subtypes": [
+   "Lulufon"
+  ],
+  "oracle_text": "[+1]: Until your next turn, whenever a creature deals combat damage to you or Lulufon, put three -1/-1 counters on that creature.\n[0]: Target creature you control gets +3/+3 and gains trample until end of turn. It attacks this turn if able. Draw a card.\n[−7]: Destroy all other legendary permanents. You get an emblem with \"At the beginning of each opponent's upkeep, that player sacrifices a creature.\"",
+  "loyalty": "4",
+  "image": "https://mtg.design/i/nayz65.jpg",
+  "colors": [
+   "U",
+   "B",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "144",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Mira Pestis",
+  "mana_cost": "{2}{W}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Cleric"
+  ],
+  "oracle_text": "Mira Pestis enters the battlefield with four flame counters on it.\nWhenever a creature deals damage to Mira Pestis, that creature's controller loses 2 life.\nRemove a flame counter from Mira Pestis: Regenerate it.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://mtg.design/i/exwi70.jpg",
+  "colors": [
+   "W",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "145",
+  "rarity": "rare"
+ },
+ {
+  "name": "Nada Gardia",
+  "mana_cost": "{2}{U}{R}",
+  "type": "Legendary Artifact Creature",
+  "subtypes": [
+   "Construct"
+  ],
+  "oracle_text": "Nada Gardia has hexproof and indestructible as long as it's untapped.\n{T}: Nada Gardia deals 2 damage to target creature or player.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://mtg.design/i/ptyt31.jpg",
+  "colors": [
+   "U",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "146",
+  "rarity": "rare"
+ },
+ {
+  "name": "Nameless Soldier, Prisoner",
+  "mana_cost": "{B}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Rogue"
+  ],
+  "oracle_text": "When Nameless Soldier enters the battlefield, target opponent may put a Treasure token onto the battlefield. If that player does, choose a creature he or she controls and Nameless Soldier deals 5 damage to it. If not, you put a Treasure token onto the battlefield. (It has \"{T}, Sacrifice this artifact: Add one mana of any color to your mana pool.\")\n{1}{B}{R}: Return Nameless Soldier to its owner's hand.",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://mtg.design/i/smnn55.jpg",
+  "colors": [
+   "B",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "147",
+  "rarity": "rare",
+  "related_cards": [
+   {
+    "name": "Treasure",
+    "mana_cost": "",
+    "type": "Token Artifact",
+    "subtypes": [
+     "Treasure"
+    ],
+    "oracle_text": "{T}, Sacrifice this artifact: Add one mana of any color to your mana pool.",
+    "image": "https://mtg.design/i/jfvb12.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Nemesis",
+  "mana_cost": "{4}{W}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Knight"
+  ],
+  "oracle_text": "Nemesis enters the battlefield with two limb counters on it. As long as it has a limb counter, it has first strike.\nWhenever Nemesis is dealt damage, remove a limb counter from it. If you do, put a 3/3 black Knight creature token named Nega-Nemesis onto the battlefield.",
+  "power": "5",
+  "toughness": "5",
+  "image": "https://mtg.design/i/smlz31.jpg",
+  "colors": [
+   "W",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "148",
+  "rarity": "mythic",
+  "related_cards": [
+   {
+    "name": "Nega-Nemesis",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Knight"
+    ],
+    "power": "3",
+    "toughness": "3",
+    "image": "https://mtg.design/i/ozno55.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Nol Gardia",
+  "mana_cost": "{1}{U}{R}",
+  "type": "Artifact Creature",
+  "subtypes": [
+   "Construct"
+  ],
+  "oracle_text": "Defender\nPrevent all combat damage that would be dealt to Nol Gardia.\nWhen Nol Gardia becomes the target of a spell, sacrifice it.",
+  "power": "2",
+  "toughness": "4",
+  "image": "https://mtg.design/i/gvpa83.jpg",
+  "colors": [
+   "U",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "149",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Oagh Burleigh",
+  "mana_cost": "{G}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human"
+  ],
+  "oracle_text": "Deathtouch\n{2}{B}, {T}, Exile a creature card from your graveyard: Draw a card.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://mtg.design/i/axuc16.jpg",
+  "colors": [
+   "U",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "150",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Parasitic Bud",
+  "mana_cost": "{2}{B}{G}",
+  "type": "Enchantment",
+  "subtypes": [
+   "Aura"
+  ],
+  "oracle_text": "Enchant creature\nYou control enchanted creature. It's a Plant in addition to its other types.\nAt the beginning of your upkeep, put a -1/-1 counter on enchanted creature.",
+  "image": "https://mtg.design/i/pgvv53.jpg",
+  "colors": [
+   "B",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "151",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Paul Hutchison",
+  "mana_cost": "{1}{U}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human"
+  ],
+  "oracle_text": "Whenever a creature deals combat damage to you, put a -1/-1 counter on it.\nWhenever a creature an opponent controls with a -1/-1 counter on it dies, draw a card.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://mtg.design/i/gmid80.jpg",
+  "colors": [
+   "U",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "152",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Quidol Baruva",
+  "mana_cost": "{3}{W}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Bird"
+  ],
+  "oracle_text": "Flying\nAt the beginning of your upkeep, put a -1/-1 counter on Quidol Baruva and a 1/1 white Bird creature token with flying named Baruvi onto the battlefield.",
+  "power": "5",
+  "toughness": "5",
+  "image": "https://mtg.design/i/heia77.jpg",
+  "colors": [
+   "W",
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "153",
+  "rarity": "rare",
+  "related_cards": [
+   {
+    "name": "Baruvi",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Bird"
+    ],
+    "oracle_text": "Flying",
+    "power": "1",
+    "toughness": "1",
+    "image": "https://mtg.design/i/cabk70.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Quidol Mandas",
+  "mana_cost": "{3}{B}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Mutant"
+  ],
+  "oracle_text": "Whenever Quidol Mandas attacks, target creature defending player controls blocks it this turn if able.\nWhen Quidol Mandas dies, target opponent draws two cards.",
+  "power": "5",
+  "toughness": "5",
+  "image": "https://mtg.design/i/nhep69.jpg",
+  "colors": [
+   "B",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "154",
+  "rarity": "rare"
+ },
+ {
+  "name": "Quidol Parapherm",
+  "mana_cost": "{3}{B}{G}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Plant"
+  ],
+  "oracle_text": "Reach, deathtouch\nWhenever a creature dealt damage by Quidol Parapherm this turn dies, return that card to the battlefield under your control.\nWhen Quidol Parapherm leaves the battlefield, sacrifice each creature it returned.",
+  "power": "1",
+  "toughness": "6",
+  "image": "https://mtg.design/i/drhe50.jpg",
+  "colors": [
+   "B",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "155",
+  "rarity": "rare"
+ },
+ {
+  "name": "Quidol Varm",
+  "mana_cost": "{2}{B}{G}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Worm"
+  ],
+  "oracle_text": "When Quidol Varm dies, put two 2/2 black and green Worm creature tokens named Varm onto the battlefield.",
+  "power": "3",
+  "toughness": "4",
+  "image": "https://mtg.design/i/kakz13.jpg",
+  "colors": [
+   "B",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "156",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "Varm",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Worm"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "image": "https://mtg.design/i/crlm78.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Quidri Lardo",
+  "mana_cost": "{3}{G}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Insect"
+  ],
+  "oracle_text": "Quidri Lardo enters the battlefield with three light counters on it.\nAs long as Quidri Lardo has a light counter on it, Insects you control get +1/+1 and have indestructible.\n{2}: Remove a light counter from Quidri Lardo. Only your opponents may activate this ability.",
+  "power": "3",
+  "toughness": "4",
+  "image": "https://mtg.design/i/czke46.jpg",
+  "colors": [
+   "W",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "157",
+  "rarity": "rare"
+ },
+ {
+  "name": "Restoration of the Holy Land",
+  "mana_cost": "{4}{W}{U}",
+  "type": "Sorcery",
+  "oracle_text": "Destroy all artifacts and enchantments your opponents control. Remove all -1/-1 counters from creatures you control. You gain 2 life for each permanent destroyed and each counter removed this way.",
+  "image": "https://mtg.design/i/utpk90.jpg",
+  "colors": [
+   "W",
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "158",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Septiego, Sword Master",
+  "mana_cost": "{1}{W}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Knight"
+  ],
+  "oracle_text": "First strike\nWhen Septiego dies, you may search your library for a Human or Knight card, reveal it, put it into your hand, then shuffle your library.",
+  "power": "3",
+  "toughness": "2",
+  "image": "https://mtg.design/i/vmra36.jpg",
+  "colors": [
+   "W",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "159",
+  "rarity": "rare"
+ },
+ {
+  "name": "Serrak, Maker of Geneans",
+  "mana_cost": "{2}{W}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Folk",
+   "Cleric"
+  ],
+  "oracle_text": "When Serrak enters the battlefield, put two 3/3 white Ooze creature tokens named Genean onto the battlefield. They have \"Whenever a -1/-1 counter is put on this creature, target opponent gains control of it.\"\nWhen Serrak dies, put a -1/-1 counter on each Ooze.",
+  "power": "1",
+  "toughness": "2",
+  "image": "https://mtg.design/i/brqq28.jpg",
+  "colors": [
+   "W",
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "160",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "Genean",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Ooze"
+    ],
+    "oracle_text": "Whenever a -1/-1 counter is put on Genean, target opponent gains control of it.",
+    "power": "3",
+    "toughness": "3",
+    "image": "https://mtg.design/i/brfz51.jpg"
+   }
+  ]
+ },
+ {
+  "name": "The Dark One",
+  "mana_cost": "{4}{U}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Avatar"
+  ],
+  "oracle_text": "Hexproof, indestructible\nThe Dark One can't attack or block and enters the battlefield with three dark counters on it.\nWhenever a creature deals combat damage to you, remove a dark counter from The Dark One. When it has none, sacrifice it.\nAt the beginning of each opponent's upkeep, that player Darkens 1. (He or she puts a -1/-1 counter on a creature he or she controls.)",
+  "power": "5",
+  "toughness": "5",
+  "image": "https://mtg.design/i/tvdi90.jpg",
+  "colors": [
+   "U",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "161",
+  "rarity": "mythic"
+ },
+ {
+  "name": "The Expedition Vanishes",
+  "mana_cost": "{2}{W}{B}",
+  "type": "Sorcery",
+  "oracle_text": "Exile two target creatures you control and up to one target creature you don't control. Put three 2/2 black Zombie creature tokens named Living Dead onto the battlefield.",
+  "image": "https://mtg.design/i/rghs75.jpg",
+  "colors": [
+   "W",
+   "B"
+  ],
+  "set": "did",
+  "collector_number": "162",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "Living Dead",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Zombie"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "image": "https://mtg.design/i/qeon61.jpg"
+   }
+  ]
+ },
+ {
+  "name": "The Frozen Forge",
+  "mana_cost": "{1}{W}{U}",
+  "type": "Enchantment",
+  "oracle_text": "When The Frozen Forge enters the battlefield, tap target creature. It doesn't untap during its controller's untap step for as long as you control The Frozen Forge.\n{4}, Sacrifice The Frozen Forge: Return target Equipment card from your graveyard to the battlefield.",
+  "image": "https://mtg.design/i/ajrk82.jpg",
+  "colors": [
+   "W",
+   "U"
+  ],
+  "set": "did",
+  "collector_number": "163",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Vault Defenses",
+  "mana_cost": "{1}{U}{R}",
+  "type": "Enchantment",
+  "oracle_text": "Constructs and Golems you control get +1/+1.\nWhenever a Construct or Golem enters the battlefield under your control, Vault Defenses deals 1 damage to target creature or player.",
+  "image": "https://mtg.design/i/jzhv47.jpg",
+  "colors": [
+   "U",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "164",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Western Warrior",
+  "mana_cost": "{1}{R}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Human",
+   "Warrior"
+  ],
+  "oracle_text": "Western Warrior can't attack unless you control another white or black creature or a creature has attacked you since your last turn.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/iohl74.jpg",
+  "colors": [
+   "W",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "165",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Wi Lardo",
+  "mana_cost": "{1}{G}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Insect"
+  ],
+  "oracle_text": "Flying\nWhenever Wi Lardo deals combat damage to a player, put a 1/1 green Insect creature token named Lardis onto the battlefield.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://mtg.design/i/mkbx74.jpg",
+  "colors": [
+   "W",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "166",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "Lardis",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Insect"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "image": "https://mtg.design/i/cgun98.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Widda Queen",
+  "mana_cost": "{4}{G}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Snake"
+  ],
+  "oracle_text": "When Widda Queen enters the battlefield, gain control of target creature with power 3 or less for as long as you control Widda Queen. That creature is a Snake in addition to its other types.\nOther Snakes you control get +1/+1.",
+  "power": "4",
+  "toughness": "5",
+  "image": "https://mtg.design/i/asgy41.jpg",
+  "colors": [
+   "U",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "167",
+  "rarity": "rare"
+ },
+ {
+  "name": "Widdacona",
+  "mana_cost": "{3}{G}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Snake"
+  ],
+  "oracle_text": "When Widdacona enters the battlefield, put a 0/1 green and blue Egg creature token named Widda Egg onto the battlefield.\nWiddacona has hexproof as long as you control another Snake.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/zzos83.jpg",
+  "colors": [
+   "U",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "168",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "Widda Egg",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Egg"
+    ],
+    "power": "0",
+    "toughness": "1",
+    "image": "https://mtg.design/i/txcx46.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Withered Giant",
+  "mana_cost": "{3}{R}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Giant"
+  ],
+  "oracle_text": "When Withered Giant enters the battlefield, put a -1/-1 counter on each of up to two target creatures.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://mtg.design/i/mgss70.jpg",
+  "colors": [
+   "R",
+   "G"
+  ],
+  "set": "did",
+  "collector_number": "169",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Young Mercenary, Tribute",
+  "mana_cost": "{1}{R}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human",
+   "Mercenary"
+  ],
+  "oracle_text": "When Young Mercenary enters the battlefield, you may search your library for a Firearm card, reveal it, put it into your hand, then shuffle your library.\nWhenever Young Mercenary attacks, put a journey counter on it. Then if it has three or more journey counters on it, transform it.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://mtg.design/i/anqn95.jpg",
+  "colors": [
+   "W",
+   "R"
+  ],
+  "set": "did",
+  "collector_number": "170",
+  "rarity": "rare",
+  "back": {
+   "name": "Young Mercenary, Survivor",
+   "type": "Legendary Creature",
+   "subtypes": [
+    "Human",
+    "Mercenary"
+   ],
+   "oracle_text": "Vigilance, lifelink\nYoung Mercenary can't be sacrificed and can't have -1/-1 counters placed on it.\nFirearm Equipment you control have equip {0}.",
+   "power": "4",
+   "toughness": "4",
+   "image": "https://mtg.design/i/wrdg04.jpg"
+  }
+ },
+ {
+  "name": "Abyssal Shadow",
+  "mana_cost": "{7}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Evil"
+  ],
+  "oracle_text": "At the beginning of each opponent's upkeep, that player sacrifices a creature or has a basic land he or she controls other than Wastes permanently become Wastes.\nWhenever a creature is sacrificed, put a +1/+1 counter on Abyssal Shadow.\n(Wastes add colorless mana.)",
+  "power": "5",
+  "toughness": "7",
+  "image": "https://mtg.design/i/hxjz31.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "171",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Ancient King's Armor",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +4/+4.\nEquipped creature can't attack or block unless you control two or more other artifacts.\nEquip {2}",
+  "image": "https://mtg.design/i/mksg65.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "172",
+  "rarity": "rare"
+ },
+ {
+  "name": "Battle Sword",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Whenever equipped creature attacks, put a swing counter on Battle Sword.\nEquipped creature gets +1/+0 for each swing counter on Battle Sword.\nEquip {4}",
+  "image": "https://mtg.design/i/qebf14.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "173",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Black Scar",
+  "mana_cost": "{4}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +2/+0 and has first strike and haste.\nEquip {2}",
+  "image": "https://mtg.design/i/yrqp66.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "174",
+  "rarity": "rare"
+ },
+ {
+  "name": "Chaos Shield",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets -2/+4 and has hexproof.\nEquip {1}",
+  "image": "https://mtg.design/i/wmso95.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "175",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Crystaline Blade",
+  "mana_cost": "{4}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +2/+0.\nWhenever equipped creature attacks, tap target creature defending player controls.\nEquip {2}",
+  "image": "https://mtg.design/i/ipie21.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "176",
+  "rarity": "rare"
+ },
+ {
+  "name": "Dark Defiler",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +2/+0.\nWhenever equipped creature deals combat damage to a player, that player Darkens 2. (He or she puts two -1/-1 counters on a creature he or she controls.)\nEquip {2}",
+  "image": "https://mtg.design/i/rtaa71.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "177",
+  "rarity": "rare"
+ },
+ {
+  "name": "Evil Tusk",
+  "mana_cost": "{4}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +2/+2 and has lifelink.\nWhenever equipped creature deals combat damage to a player, draw a card.\nEquip {3}",
+  "image": "https://mtg.design/i/vsuw63.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "178",
+  "rarity": "rare"
+ },
+ {
+  "name": "Executioner",
+  "mana_cost": "{4}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +3/+0 and has wither. (It deals damage to creatures in the form of -1/-1 counters.)\nWhenever equipped creature deals damage to a creature, that creature loses all abilities for as long as it has a -1/-1 counter on it.\nEquip {3}",
+  "image": "https://mtg.design/i/gejs93.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "179",
+  "rarity": "rare"
+ },
+ {
+  "name": "Gas Mask",
+  "mana_cost": "{1}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +0/+2 and can't have -1/-1 counters placed on it.\nAs long as equipped creature has a Firearm attached to it, it has first strike.\nEquip {1}",
+  "image": "https://mtg.design/i/dldh74.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "180",
+  "rarity": "common"
+ },
+ {
+  "name": "Gold Face",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "oracle_text": "{T}: Add one mana of any color to your mana pool.\n{T}: Draw a card. Activate this ability only if you've cast an instant or sorcery spell this turn.",
+  "image": "https://mtg.design/i/bbun73.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "181",
+  "rarity": "rare"
+ },
+ {
+  "name": "Golden Statue",
+  "mana_cost": "{5}",
+  "type": "Artifact Creature",
+  "subtypes": [
+   "Construct"
+  ],
+  "oracle_text": "When Golden Statue enters the battlefield, you may search your library for a card named Golden Statue or Queen's Staff, reveal it, put it into your hand, then shuffle your library.",
+  "power": "3",
+  "toughness": "5",
+  "image": "https://mtg.design/i/nvql62.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "182",
+  "rarity": "common"
+ },
+ {
+  "name": "Grenade Launcher",
+  "mana_cost": "{4}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment",
+   "Firearm"
+  ],
+  "oracle_text": "Ammo 1 (This enters the battlefield with an ammo counter on it. {2}, Tap equipped creature: Refill it.)\nTap equipped creature, Remove an ammo counter from Grenade Launcher: Grenade Launcher deals 3 damage to target creature and 1 damage to each other creature.\nEquip {3}",
+  "image": "https://mtg.design/i/okxv47.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "183",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Healing Amulet",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "oracle_text": "At the beginning of your upkeep, choose one — You gain 1 life; or remove a -1/-1 counter from target creature you control.",
+  "image": "https://mtg.design/i/ccra38.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "184",
+  "rarity": "common"
+ },
+ {
+  "name": "Heart of the Tower",
+  "mana_cost": "{7}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Plant"
+  ],
+  "oracle_text": "At the beginning of your end step, if you don't control Nega-Lulufon, put a legendary 4/4 black Demon creature token with vigilance named Nega-Lulufon onto the battlefield.\nHeart of the Tower has hexproof and indestructible as long as you control Nega-Lulufon.\nWhenever another creature dies, put a +1/+1 counter on Nega-Lulufon.",
+  "power": "0",
+  "toughness": "6",
+  "image": "https://mtg.design/i/eqzx67.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "185",
+  "rarity": "mythic",
+  "related_cards": [
+   {
+    "name": "Nega-Lulufon",
+    "mana_cost": "",
+    "type": "Token Legendary Creature",
+    "subtypes": [
+     "Demon"
+    ],
+    "oracle_text": "Vigilance",
+    "power": "4",
+    "toughness": "4",
+    "image": "https://mtg.design/i/rfwf85.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Idol of Sorrow",
+  "mana_cost": "{2}",
+  "type": "Legendary Artifact",
+  "oracle_text": "When Idol of Sorrow enters the battlefield, target opponent gains control of it.\nAt the beginning of your upkeep, Darken 1. (Put a -1/-1 counter on a creature you control.)\n{3}: Target opponent gains control of Idol of Sorrow. Activate this ability only any time you could cast a sorcery.",
+  "image": "https://mtg.design/i/vdlh08.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "186",
+  "rarity": "rare"
+ },
+ {
+  "name": "Inert Dragon Sword",
+  "mana_cost": "{1}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Whenever equipped creature deals combat damage to a player, put a light counter on Inert Dragon Sword.\nAs long as Inert Dragon Sword has three or more light counters on it, equipped creature gets +4/+4 and has reach.\nEquip {1}",
+  "image": "https://mtg.design/i/jrog08.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "187",
+  "rarity": "rare"
+ },
+ {
+  "name": "Ingram M11",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment",
+   "Firearm"
+  ],
+  "oracle_text": "Ammo 4 (This enters the battlefield with four ammo counters on it. {2}, Tap equipped creature: Refill them.)\nWhenever equipped creature attacks, you may remove any number of ammo counters from Ingram M11. If you do, Ingram M11 deals that much damage to target creature.\nEquip {2}",
+  "image": "https://mtg.design/i/uiqv65.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "188",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Lawful Blade",
+  "mana_cost": "{2}",
+  "type": "Legendary Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +1/+1 and has first strike.\nWhenever equipped creature dies, you may pay {2}. If you do, transform Lawful Blade.\nEquip {2}",
+  "image": "https://mtg.design/i/byvr56.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "189",
+  "rarity": "mythic",
+  "back": {
+   "name": "Perfected Moonlight",
+   "type": "Legendary Artifact",
+   "subtypes": [
+    "Equipment"
+   ],
+   "oracle_text": "Equipped creature gets +2/+2 and has lifelink.\nWhenever equipped creature attacks, Perfected Moonlight deals 3 damage divided as you choose among any number of target creatures defending player controls.\nEquip {2}",
+   "image": "https://mtg.design/i/wyxp73.jpg"
+  }
+ },
+ {
+  "name": "Lord Myu's Armor",
+  "mana_cost": "{2}",
+  "type": "Legendary Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Lord Myu's Armor enters the battlefield with two seal counters on it. It can't be attached to a creature as long as it has a seal counter on it.\nWhenever you cast a white spell, remove a seal counter from Lord Myu's Armor.\nEquipped creature gets +3/+3.\nAt the beginning of your upkeep, remove all -1/-1 counters from equipped creature.\nEquip {2}",
+  "image": "https://mtg.design/i/uocd80.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "190",
+  "rarity": "rare"
+ },
+ {
+  "name": "M1911",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment",
+   "Firearm"
+  ],
+  "oracle_text": "Ammo 3 (This enters the battlefield with three ammo counters on it. {2}, Tap equipped creature: Refill them.)\nWhenever equipped creature attacks, you may remove an ammo counter from M1911. If you do, M1911 deals 1 damage to target creature or player.\nEquip {1}",
+  "image": "https://mtg.design/i/zpnn74.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "191",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "M3 Super 90",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment",
+   "Firearm"
+  ],
+  "oracle_text": "Ammo 2 (This enters the battlefield with two ammo counters on it. {2}, Tap equipped creature: Refill them.)\nWhenever equipped creature becomes blocked, you may remove an ammo counter from M3 Super 90. If you do, M3 Super 90 deals 3 damage to each creature blocking equipped creature.\nEquip {2}",
+  "image": "https://mtg.design/i/ciik15.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "192",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "One-Eyed Spear",
+  "mana_cost": "{2}",
+  "type": "Legendary Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "{1}, Sacrifice a creature: Put an offering counter on One-Eyed Spear.\nEquipped creature gets +2/+2 for each offering counter on One-Eyed Spear.\nEquip {2}",
+  "image": "https://mtg.design/i/mvpb19.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "193",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Panzerfaust",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "subtypes": [
+   "Firearm"
+  ],
+  "oracle_text": "{2}, Tap an untapped creature you control, Sacrifice Panzerfaust: Panzerfaust deals 7 damage to target creature.",
+  "image": "https://mtg.design/i/wnjy22.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "194",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Purifying Crystal",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "oracle_text": "{1}, {T}, Sacrifice Purifying Crystal: Choose one — Destroy target enchantment; or remove all -1/-1 counters from target creature.",
+  "image": "https://mtg.design/i/efln64.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "195",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Queen's Staff",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "oracle_text": "{T}: Add {G} or {U} to your mana pool. If you control a Snake, add {G}{U} to your mana pool instead.",
+  "image": "https://mtg.design/i/ubmp85.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "196",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Rock of Life",
+  "mana_cost": "{1}",
+  "type": "Artifact",
+  "oracle_text": "{2}, {T}, Sacrifice Rock of Life: Remove all -1/-1 counters from target creature. You gain 2 life for each counter removed this way. Draw a card.",
+  "image": "https://mtg.design/i/ymxn99.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "197",
+  "rarity": "common"
+ },
+ {
+  "name": "SSG 69",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment",
+   "Firearm"
+  ],
+  "oracle_text": "Ammo 1 (This enters the battlefield with an ammo counter on it. {2}, Tap equipped creature: Refill it.)\nTap equipped creature, Remove an ammo counter from SSG 69: SSG 69 deals 4 damage to target creature.\nEquip {3}",
+  "image": "https://mtg.design/i/pcnk04.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "198",
+  "rarity": "rare"
+ },
+ {
+  "name": "Sacrificial Mask",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +1/+2.\nWhenever equipped creature attacks, Sacrificial Mask deals 3 damage to another creature chosen at random.\nEquip {2}",
+  "image": "https://mtg.design/i/pqcm21.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "199",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Shadow Mask",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +2/+2 and can't be blocked except by two or more creatures.\nEquip—{1}, Darken 1. (Put a -1/-1 counter on a creature you control.)",
+  "image": "https://mtg.design/i/hywy67.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "200",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Stun Gun",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +1/+0.\nWhenever equipped creature blocks or becomes blocked by a creature, that creature gets -2/-0 until end of turn.\nEquip {1}",
+  "image": "https://mtg.design/i/irhl22.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "201",
+  "rarity": "common"
+ },
+ {
+  "name": "Topaz Glass",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "oracle_text": "Topaz Glass enters the battlefield with three light counters on it.\n{2}, {T}, Remove a light counter from Topaz Glass: Topaz Glass deals 1 damage to target creature. If that creature is a Spirit, Topaz Glass deals 3 damage to it instead.",
+  "image": "https://mtg.design/i/savq65.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "202",
+  "rarity": "common"
+ },
+ {
+  "name": "Widda's Bow",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature has \"{T}: Tap target creature. It doesn't untap during its controller's next untap step.\"\nEquip {3}",
+  "image": "https://mtg.design/i/ptjv65.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "203",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Wyvern",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "subtypes": [
+   "Equipment"
+  ],
+  "oracle_text": "Equipped creature gets +4/+2.\nAt the beginning of your upkeep, if Wyvern is attached to a creature, you lose 2 life unless you pay {2}.\nEquip {1}",
+  "image": "https://mtg.design/i/ovxb00.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "204",
+  "rarity": "rare"
+ },
+ {
+  "name": "Altar of Dark",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Altar of Dark enters the battlefield tapped.\n{T}: Add {B} to your mana pool.\n{3}{B}, {T}: Each player Darkens 1. (He or she puts a -1/-1 counter on a creature he or she controls.)",
+  "image": "https://mtg.design/i/zecd91.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "205",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Altar of Light",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Altar of Light enters the battlefield tapped.\n{T}: Add {W} to your mana pool.\n{3}{W}, {T}: Remove all -1/-1 counters from target creature.\n{5}{W}, {T}: Transform target permanent you control named Lawful Blade.",
+  "image": "https://mtg.design/i/aawk60.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "206",
+  "rarity": "rare"
+ },
+ {
+  "name": "Cliff World",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Cliff World enters the battlefield tapped.\n{T}: Add {W} to your mana pool.\n{3}{W}, {T}: Return target creature you control to its owner's hand.",
+  "image": "https://mtg.design/i/agbr76.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "207",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Heart of the Forest",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "{T}: Add {G} to your mana pool.\n{2}{G}, {T}, Sacrifice Heart of the Forest: Remove all -1/-1 counters from target creature, then put two +1/+1 counters on it.",
+  "image": "https://mtg.design/i/hvky47.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "208",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Insect Area",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Insect Area enters the battlefield tapped.\n{T}: Add {G} to your mana pool.\n{3}{G}, {T}: Insects you control get +1/+1 until end of turn.",
+  "image": "https://mtg.design/i/ykmz01.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "209",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Mansion of Howling Winds",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "{T}: Add {1} to your mana pool.\n{4}, {T}: Creatures with power 2 or less can't block this turn.",
+  "image": "https://mtg.design/i/qzdw09.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "210",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Miner's Cemetery",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Miner's Cemetery enters the battlefield tapped.\n{T}: Add {B} to your mana pool.\n{3}{B}, {T}, Sacrifice Miner's Cemetery: Return target creature card from your graveyard to your hand.",
+  "image": "https://mtg.design/i/mblw43.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "211",
+  "rarity": "common"
+ },
+ {
+  "name": "Moving Platform Area",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Moving Platform Area enters the battlefield tapped.\n{T}: Add {U} or {R} to your mana pool.\n{3}{U}{R}, {T}: Target creature can't be blocked this turn. Whenever it deals combat damage to a player this turn, draw a card.",
+  "image": "https://mtg.design/i/lmhq29.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "212",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Ocean Fort",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "{T}: Add {1} to your mana pool.\n{4}, {T}, Sacrifice Ocean Fort: Ocean Fort deals 3 damage to target attacking creature. Put a 0/1 green and blue Egg creature token named Widda Egg onto the battlefield.",
+  "image": "https://mtg.design/i/xrfg19.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "213",
+  "rarity": "common",
+  "related_cards": [
+   {
+    "name": "Widda Egg",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Egg"
+    ],
+    "power": "0",
+    "toughness": "1",
+    "image": "https://mtg.design/i/txcx46.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Old Battlefield",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Old Battlefield enters the battlefield tapped.\n{T}: Add {W} or {B} to your mana pool.\n{3}{W}{B}, {T}: Put a 1/1 black Skeleton creature token named High Skeleton onto the battlefield.",
+  "image": "https://mtg.design/i/uqgi33.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "214",
+  "rarity": "uncommon",
+  "related_cards": [
+   {
+    "name": "High Skeleton",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "subtypes": [
+     "Skeleton"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "image": "https://mtg.design/i/fmkg08.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Poison Area",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "{T}: Add {1} to your mana pool.\n{6}, {T}: Put a -1/-1 counter on target attacking creature. Activate this ability only if no artifact named Purifying Crystal is on the battlefield.",
+  "image": "https://mtg.design/i/jbyq61.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "215",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Queen's Palace",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Queen's Palace enters the battlefield tapped.\n{T}: Add {G} or {U} to your mana pool.\n{3}{G}{U}, {T}: Tap target creature. It doesn't untap during its controller's next untap step.",
+  "image": "https://mtg.design/i/ggra64.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "216",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Quiet Shore",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Quiet Shore enters the battlefield tapped.\n{T}: Add {U} to your mana pool.\n{2}{U}, {T}, Sacrifice Quiet Shore: Target creature can't be blocked this turn. Draw a card.",
+  "image": "https://mtg.design/i/nwai48.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "217",
+  "rarity": "common"
+ },
+ {
+  "name": "Red Sand Spire",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Red Sand Spire enters the battlefield tapped.\n{T}: Add {R} to your mana pool.\n{3}{R}, {T}: Target creature can't block this turn.",
+  "image": "https://mtg.design/i/pgqw27.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "218",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Sanctum of Azure Light",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Sanctum of Azure Light enters the battlefield tapped with three light counters on it.\n{T}: Add {1} to your mana pool.\n{T}, Remove a light counter from Sanctum of Azure Light: Add {U}{U} to your mana pool.",
+  "image": "https://mtg.design/i/gedp19.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "219",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Scouring Rush",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Scouring Rush enters the battlefield tapped.\n{T}: Add {B} or {G} to your mana pool.\n{3}{B}{G}, {T}: Put a -1/-1 counter on target creature. It gets +3/+3 until end of turn.",
+  "image": "https://mtg.design/i/pkfd63.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "220",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "The Dark Reality",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "The Dark Reality enters the battlefield tapped.\n{T}: Add {B} to your mana pool.\n{2}{B}: Until end of turn, The Dark Reality becomes a 3/3 black Horror creature with \"Whenever this creature deals combat damage to a player, that player Darkens 1.\" It's still a land.",
+  "image": "https://mtg.design/i/crgn25.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "221",
+  "rarity": "rare"
+ },
+ {
+  "name": "The Forge",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "The Forge enters the battlefield tapped.\n{T}: Add {R} or {W} to your mana pool.\n{3}{R}{W}, {T}: Attach target Equipment you control to target creature you control. That creature gets +1/+1 until end of turn.",
+  "image": "https://mtg.design/i/mskv86.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "222",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Waterfall World",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "Waterfall World enters the battlefield tapped.\n{T}: Add {U} to your mana pool.\n{3}{U}, {T}: Target creature gains flying until end of turn.",
+  "image": "https://mtg.design/i/yhzg76.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "223",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "White Wall Area",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "White Wall Area enters the battlefield tapped.\nWhen White Wall Area enters the battlefield, you may pay {3}. If you do, search your library for an Equipment card, reveal it, put it into your hand, then shuffle your library.\n{T}: Add {W} to your mana pool.",
+  "image": "https://mtg.design/i/szzu43.jpg",
+  "colors": [],
+  "set": "did",
+  "collector_number": "224",
+  "rarity": "uncommon"
+ }
+]
+[Common]
+1 Baruva
+1 Baruvis
+1 Expedition Soldier
+1 Forest Fruit
+1 Forest Root
+1 Gale Lardo
+1 Gale Moldor
+1 Genean
+1 Mira Lardo
+1 Nega-Moldor
+1 Nega-Moldori
+1 Pestis
+1 Spears of Retribution
+1 Stone Guardian
+1 Birash
+1 Endure Fire
+1 Faltis
+1 Gale Birash
+1 Gale Falt
+1 Gil Gardia
+1 Hydrosphere
+1 Ice Clad
+1 Lofis
+1 Makara
+1 Sea Fangs
+1 Sol
+1 Sol Gardia
+1 Symbol of Passage
+1 Dark Puppet
+1 Dark Soldier
+1 Drifting Death
+1 Eclipse
+1 Expedition Archer
+1 Gale Mandas
+1 Mandas
+1 Mutant Biomass
+1 Mutant Crawler
+1 Mutant Wall
+1 Onyx Demon
+1 Para-Garp
+1 Para-Mandas
+1 Reckless Strength
+1 Shadow Skin
+1 Burning Lizard
+1 Del Gardia
+1 Dismembering Shot
+1 Exploding Chest
+1 Flame Breath
+1 Flame Strike
+1 Fool's Fruit
+1 Gale Gardia
+1 Garp
+1 Infernal Hound
+1 Lava Bird
+1 Magma Spewer
+1 Rising Lava
+1 Slasher
+1 Acid Crawler
+1 Blocking Vines
+1 Forest Dew
+1 Gale Varm
+1 Grundam
+1 Lardo
+1 Mi Grundam
+1 Para-Lardo
+1 Para-Moldor
+1 Parapherm
+1 Strange Egg
+1 Varmis
+1 Widda Archer
+1 Widda Warrior
+1 Wigale Lardo
+1 Wise Man's Fruit
+1 Gas Mask
+1 Golden Statue
+1 Healing Amulet
+1 Rock of Life
+1 Stun Gun
+1 Topaz Glass
+[Uncommon]
+1 David Bunch
+1 Duhrin of the Cemetery
+1 Lynn and Sharyl
+1 Ramirez Martin
+1 Spheres of Judgment
+1 The Old Man
+1 Dark Protrusion
+1 Falt
+1 Ice Golem
+1 JaMarc Neeley
+1 Watcher's Gaze
+1 Garpis
+1 Malice
+1 Phagos
+1 The Cloaked Stranger
+1 Zastari, Thief of a Thousand Keys
+1 Fire Genie
+1 Master Fadin
+1 Mira Moldori
+1 Scarring Flame
+1 Volcannon
+1 Dragon Flower
+1 Egg-Crazed Expeditioner
+1 Gale Parapherm
+1 Migale Grundam
+1 Aeaine Vigil
+1 Brutal Giant
+1 Crystal Armor
+1 Dark Matter
+1 Gale Garp
+1 Greater Demon
+1 Lardo Nest
+1 Lee Maynor
+1 Lof, Tower Ferryman
+1 Lost Thoughts
+1 Nol Gardia
+1 Oagh Burleigh
+1 Parasitic Bud
+1 Paul Hutchison
+1 Quidol Varm
+1 Serrak, Maker of Geneans
+1 The Expedition Vanishes
+1 The Frozen Forge
+1 Vault Defenses
+1 Western Warrior
+1 Wi Lardo
+1 Widdacona
+1 Withered Giant
+1 Battle Sword
+1 Chaos Shield
+1 Grenade Launcher
+1 Ingram M11
+1 M1911
+1 M3 Super 90
+1 Panzerfaust
+1 Purifying Crystal
+1 Queen's Staff
+1 Sacrificial Mask
+1 Shadow Mask
+1 Widda's Bow
+[Rare]
+1 Invoke Lightning
+1 Prince Devian
+1 Quidol Moldor
+1 Sealed Alive
+1 Mista, Shrine Storyteller
+1 Shane, Ancient City Researcher
+1 The Fog Breather
+1 Vortex
+1 Dark Knight
+1 Dark Succubus
+1 Swallowed by the Dark
+1 The Wise One
+1 Conquest of the Spear
+1 Lord of Forgotten Flames
+1 Meteor Cascade
+1 Quidol Garp
+1 Forest Golem
+1 Roots Seal the Shrine
+1 Temple Spider
+1 Ancient King
+1 Black Dragon's Theft
+1 Chad Breshears
+1 Dark Sorcerer
+1 Earth King
+1 Earth Leech
+1 Giant Leader
+1 Harmurah Forgefist
+1 Hunter's Eyes
+1 Lord Myu
+1 Mira Pestis
+1 Nada Gardia
+1 Nameless Soldier, Prisoner
+1 Quidol Baruva
+1 Quidol Mandas
+1 Quidol Parapherm
+1 Quidri Lardo
+1 Septiego, Sword Master
+1 Widda Queen
+1 Young Mercenary, Tribute
+1 Ancient King's Armor
+1 Black Scar
+1 Crystaline Blade
+1 Dark Defiler
+1 Evil Tusk
+1 Executioner
+1 Gold Face
+1 Idol of Sorrow
+1 Inert Dragon Sword
+1 Lord Myu's Armor
+1 SSG 69
+1 Wyvern
+1 Altar of Light
+1 The Dark Reality
+[Mythic]
+1 King Lucien IV
+1 Quidol Falt
+1 Solgand
+1 Heladin Crumbles
+1 The Seed Departs
+1 Lulufon
+1 Lulufon, Perfected Being
+1 Nemesis
+1 Restoration of the Holy Land
+1 The Dark One
+1 Abyssal Shadow
+1 Heart of the Tower
+1 Lawful Blade
+1 One-Eyed Spear
+[Land]
+1 Altar of Dark
+1 Cliff World
+1 Heart of the Forest
+1 Insect Area
+1 Mansion of Howling Winds
+1 Miner's Cemetery
+1 Moving Platform Area
+1 Ocean Fort
+1 Old Battlefield
+1 Poison Area
+1 Queen's Palace
+1 Quiet Shore
+1 Red Sand Spire
+1 Sanctum of Azure Light
+1 Scouring Rush
+1 The Forge
+1 Waterfall World
+1 White Wall Area
