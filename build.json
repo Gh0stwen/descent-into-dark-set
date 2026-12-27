@@ -22,7 +22,7 @@
 "sub": "Demon",
 "layout": "regular",
 "num": 2,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -87,7 +87,7 @@
 "sub": "Equipment",
 "layout": "transform-sun",
 "num": 7,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Artifact"
 },
 {
@@ -100,7 +100,7 @@
 "sub": "Ancient Plant",
 "layout": "regular",
 "num": 8,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -113,7 +113,7 @@
 "sub": "Perfected Being",
 "layout": "regular",
 "num": 9,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -126,7 +126,7 @@
 "sub": "Ancient Cleric",
 "layout": "regular",
 "num": 10,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -139,7 +139,7 @@
 "sub": "Avatar",
 "layout": "regular",
 "num": 11,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -152,7 +152,7 @@
 "sub": "Knight",
 "layout": "regular",
 "num": 12,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -165,7 +165,7 @@
 "sub": "Snake",
 "layout": "regular",
 "num": 13,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -178,7 +178,7 @@
 "sub": "Ancient Skeleton",
 "layout": "regular",
 "num": 14,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -191,7 +191,7 @@
 "sub": "Knight",
 "layout": "regular",
 "num": 15,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -204,7 +204,7 @@
 "sub": "Insect",
 "layout": "regular",
 "num": 16,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -217,7 +217,7 @@
 "sub": "Human Mutant",
 "layout": "regular",
 "num": 17,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -230,7 +230,7 @@
 "sub": "Human Knight",
 "layout": "regular",
 "num": 18,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -243,7 +243,7 @@
 "sub": "Human Noble",
 "layout": "regular",
 "num": 19,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -256,7 +256,7 @@
 "sub": "Folk Knight",
 "layout": "regular",
 "num": 20,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -269,7 +269,7 @@
 "sub": "Human Wizard",
 "layout": "regular",
 "num": 21,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -282,7 +282,7 @@
 "sub": "Giant",
 "layout": "regular",
 "num": 22,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -295,7 +295,7 @@
 "sub": "Mutant",
 "layout": "regular",
 "num": 23,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -308,7 +308,7 @@
 "sub": "Plant",
 "layout": "regular",
 "num": 24,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -321,7 +321,7 @@
 "sub": "Bird",
 "layout": "regular",
 "num": 25,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -334,7 +334,7 @@
 "sub": "Construct",
 "layout": "regular",
 "num": 26,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Artifact Creature"
 },
 {
@@ -347,7 +347,7 @@
 "sub": "Human",
 "layout": "regular",
 "num": 27,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -360,7 +360,7 @@
 "sub": "",
 "layout": "regular",
 "num": 28,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Artifact"
 },
 {
@@ -516,7 +516,7 @@
 "sub": "Equipment",
 "layout": "regular",
 "num": 40,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Artifact"
 },
 {
@@ -968,7 +968,7 @@
 "sub": "Worm",
 "layout": "regular",
 "num": 74,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -981,7 +981,7 @@
 "sub": "Cleric",
 "layout": "regular",
 "num": 75,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -994,7 +994,7 @@
 "sub": "Human",
 "layout": "regular",
 "num": 76,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1007,7 +1007,7 @@
 "sub": "Human Soldier",
 "layout": "regular",
 "num": 77,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1046,7 +1046,7 @@
 "sub": "Human",
 "layout": "regular",
 "num": 80,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1098,7 +1098,7 @@
 "sub": "Elemental",
 "layout": "regular",
 "num": 84,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1111,7 +1111,7 @@
 "sub": "Djinn",
 "layout": "regular",
 "num": 85,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1176,7 +1176,7 @@
 "sub": "Dwarf Artificer",
 "layout": "regular",
 "num": 90,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1189,7 +1189,7 @@
 "sub": "Dwarf",
 "layout": "regular",
 "num": 91,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1202,7 +1202,7 @@
 "sub": "Human Soldier",
 "layout": "regular",
 "num": 92,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1215,7 +1215,7 @@
 "sub": "Human Rogue",
 "layout": "regular",
 "num": 93,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1228,7 +1228,7 @@
 "sub": "Human",
 "layout": "regular",
 "num": 94,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1241,7 +1241,7 @@
 "sub": "Human Rogue",
 "layout": "regular",
 "num": 95,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1410,7 +1410,7 @@
 "sub": "Human Noble",
 "layout": "regular",
 "num": 108,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1423,7 +1423,7 @@
 "sub": "Human",
 "layout": "regular",
 "num": 109,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1436,7 +1436,7 @@
 "sub": "Human",
 "layout": "regular",
 "num": 110,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1449,7 +1449,7 @@
 "sub": "Human",
 "layout": "regular",
 "num": 111,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1462,7 +1462,7 @@
 "sub": "Human",
 "layout": "regular",
 "num": 112,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1475,7 +1475,7 @@
 "sub": "Human Knight",
 "layout": "regular",
 "num": 113,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1488,7 +1488,7 @@
 "sub": "Folk Cleric",
 "layout": "regular",
 "num": 114,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1557,7 +1557,7 @@
 "sub": "Homunculus",
 "layout": "regular",
 "num": 119,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1570,7 +1570,7 @@
 "sub": "Spirit",
 "layout": "regular",
 "num": 120,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1583,7 +1583,7 @@
 "sub": "Mutant",
 "layout": "regular",
 "num": 121,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1596,7 +1596,7 @@
 "sub": "Spider",
 "layout": "regular",
 "num": 122,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1609,7 +1609,7 @@
 "sub": "Horror",
 "layout": "regular",
 "num": 123,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1622,7 +1622,7 @@
 "sub": "Equipment",
 "layout": "regular",
 "num": 124,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Artifact"
 },
 {
@@ -1921,7 +1921,8 @@
 ],
 "loy": "4",
 "sup": "",
-"type": "Planeswalker"
+"type": "Planeswalker",
+"ts": 24
 },
 {
 "k": "young-mercenary-tribute",
@@ -1934,7 +1935,7 @@
 "layout": "transform-sun",
 "num": 147,
 "dfc": "4/4",
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1947,7 +1948,7 @@
 "sub": "Ancient Evil",
 "layout": "regular",
 "num": 148,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1960,7 +1961,7 @@
 "sub": "Human Wizard",
 "layout": "regular",
 "num": 149,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1973,7 +1974,7 @@
 "sub": "Folk Wizard",
 "layout": "regular",
 "num": 150,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1986,7 +1987,7 @@
 "sub": "Folk Cleric",
 "layout": "regular",
 "num": 151,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -1999,7 +2000,7 @@
 "sub": "Skeleton Rogue",
 "layout": "regular",
 "num": 152,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -2012,7 +2013,7 @@
 "sub": "Salamander",
 "layout": "regular",
 "num": 153,
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -2949,7 +2950,7 @@
 "layout": "transform-moon",
 "num": 225,
 "ci": "",
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Artifact"
 },
 {
@@ -2963,7 +2964,7 @@
 "layout": "transform-moon",
 "num": 226,
 "ci": "RW",
-"sup": "Legendary",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -2978,7 +2979,7 @@
 "num": 227,
 "ci": "B",
 "ov": "B",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -2993,7 +2994,7 @@
 "num": 228,
 "ci": "B",
 "ov": "B",
-"sup": "Legendary Token",
+"sup": "Legen​dary",
 "type": "Creature"
 },
 {
@@ -3008,7 +3009,7 @@
 "num": 229,
 "ci": "B",
 "ov": "B",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3023,7 +3024,7 @@
 "num": 230,
 "ci": "B",
 "ov": "B",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3038,7 +3039,7 @@
 "num": 231,
 "ci": "W",
 "ov": "W",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3053,7 +3054,7 @@
 "num": 232,
 "ci": "G",
 "ov": "G",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3068,7 +3069,7 @@
 "num": 233,
 "ci": "BG",
 "ov": "BG",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3083,7 +3084,7 @@
 "num": 234,
 "ci": "R",
 "ov": "R",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3098,7 +3099,7 @@
 "num": 235,
 "ci": "B",
 "ov": "B",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3113,7 +3114,7 @@
 "num": 236,
 "ci": "R",
 "ov": "R",
-"sup": "Token",
+"sup": "",
 "type": "Artifact Creature"
 },
 {
@@ -3128,7 +3129,7 @@
 "num": 237,
 "ci": "U",
 "ov": "U",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3143,7 +3144,7 @@
 "num": 238,
 "ci": "W",
 "ov": "W",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3158,7 +3159,7 @@
 "num": 239,
 "ci": "GU",
 "ov": "GU",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3173,7 +3174,7 @@
 "num": 240,
 "ci": "G",
 "ov": "G",
-"sup": "Token",
+"sup": "",
 "type": "Creature"
 },
 {
@@ -3188,7 +3189,7 @@
 "num": 241,
 "ci": "",
 "ov": "C",
-"sup": "Token",
+"sup": "",
 "type": "Artifact"
 }
 ]
