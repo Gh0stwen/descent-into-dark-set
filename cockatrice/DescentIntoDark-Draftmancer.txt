@@ -230,12 +230,12 @@
   "type": "Legendary Creature",
   "subtypes": [
    "Human",
-   "Noble"
+   "King"
   ],
   "oracle_text": "Other creatures you control get +1/+1 for each artifact you control.\nAt the beginning of your upkeep, you lose 2 life for each artifact you control.",
   "power": "3",
   "toughness": "4",
-  "image": "https://mtg.design/i/ftyn16.jpg",
+  "image": "https://mtg.design/i/ftyn16.jpg?v=2",
   "colors": [
    "W"
   ],
