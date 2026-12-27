@@ -6,7 +6,7 @@ B={ # subject box in a 478x350 view (snake: 302x350), has rules text?
 for k,(b,t) in B.items():
     im=cv2.imread(f'/tmp/tokorig/{k}.jpg'); h,w=im.shape[:2]; s=h/350; x0,y0,x1,y1=[v*s for v in b]
     W,H=(1180,1040) if t else (1040,1230); L,T,Rr,Bt=(.07*W,.15*H,.93*W,.80*H) if t else (.06*W,.16*H,.94*W,.94*H)
-    if b[3]>=345: Bt=(.93 if t else 1.0)*H; T=(.14 if t else .15)*H
+    if b[3]>=345: Bt={'fadin':.77,'dark-archer':.82,'genean-token':.88}.get(k,.93 if t else 1.0)*H; T=(.14 if t else .15)*H
     z=min((Rr-L)/(x1-x0),(Bt-T)/(y1-y0)); 
     if k=='living-dead': z*=1.0
     ox=(L+Rr)/2-z*(x0+x1)/2; oy=(Bt-z*y1) if b[3]>=345 else (T+Bt)/2-z*(y0+y1)/2
