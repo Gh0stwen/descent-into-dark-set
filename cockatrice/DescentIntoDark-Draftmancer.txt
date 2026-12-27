@@ -1417,12 +1417,12 @@
   "mana_cost": "{4}{R}",
   "type": "Legendary Creature",
   "subtypes": [
-   "Djinn"
+   "Jinn"
   ],
   "oracle_text": "Whenever Fire Genie attacks, put a 2/1 red Elemental creature token named Infernal Spawn onto the battlefield tapped and attacking. Sacrifice that token at end of combat.",
   "power": "4",
   "toughness": "4",
-  "image": "https://mtg.design/i/jeci40.jpg",
+  "image": "https://mtg.design/i/jeci40.jpg?v=2",
   "colors": [
    "R"
   ],
