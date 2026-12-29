@@ -939,10 +939,10 @@
   "subtypes": [
    "Demon"
   ],
-  "oracle_text": "When Dark Succubus enters the battlefield, you may Darken 3. If you do, put three 2/2 black Demon Archer creature tokens with reach named Dark Archer onto the battlefield. (Put three -1/-1 counters on a creature you control to Darken 3.)",
+  "oracle_text": "When Dark Succubus enters the battlefield, you may Darken 3. If you do, put three 2/2 black Demon Archer creature tokens with reach named Dark Archer onto the battlefield. (Distribute three -1/-1 counters among creatures you control to Darken 3.)",
   "power": "5",
   "toughness": "5",
-  "image": "https://mtg.design/i/aebd15.jpg",
+  "image": "https://mtg.design/i/aebd15.jpg?v=2",
   "colors": [
    "B"
   ],
@@ -982,8 +982,8 @@
   "name": "Eclipse",
   "mana_cost": "{1}{B}",
   "type": "Instant",
-  "oracle_text": "Target creature gets -2/-2 until end of turn. You may Darken 2. If you do, that creature gets an additional -4/-4 until end of turn. (Put two -1/-1 counters on a creature you control to Darken 2.)",
-  "image": "https://mtg.design/i/nydq83.jpg",
+  "oracle_text": "Target creature gets -2/-2 until end of turn. You may Darken 2. If you do, that creature gets an additional -4/-4 until end of turn. (Distribute two -1/-1 counters among creatures you control to Darken 2.)",
+  "image": "https://mtg.design/i/nydq83.jpg?v=2",
   "colors": [
    "B"
   ],
@@ -1272,8 +1272,8 @@
   "name": "Swallowed by the Dark",
   "mana_cost": "{2}{B}{B}",
   "type": "Sorcery",
-  "oracle_text": "Darken 3. When that creature dies this turn, return it to the battlefield under your control with three +1/+1 counters on it. It's a black Avatar in addition to its other colors and types. (Put three -1/-1 counters on a creature you control to Darken 3.)",
-  "image": "https://mtg.design/i/jotb66.jpg",
+  "oracle_text": "Put three -1/-1 counters on target creature you control. When that creature dies this turn, return it to the battlefield under your control with three +1/+1 counters on it. It's a black Avatar in addition to its other colors and types.",
+  "image": "https://mtg.design/i/jotb66.jpg?v=2",
   "colors": [
    "B"
   ],
@@ -1288,10 +1288,10 @@
   "subtypes": [
    "Human"
   ],
-  "oracle_text": "When The Cloaked Stranger enters the battlefield, you may have target opponent draw a card. If you do, that player Darkens 2. (He or she puts two -1/-1 counters on a creature he or she controls.)",
+  "oracle_text": "When The Cloaked Stranger enters the battlefield, you may have target opponent draw a card. If you do, that player Darkens 2. (He or she distributes two -1/-1 counters among creatures he or she controls.)",
   "power": "2",
   "toughness": "2",
-  "image": "https://mtg.design/i/zrxs61.jpg",
+  "image": "https://mtg.design/i/zrxs61.jpg?v=2",
   "colors": [
    "B"
   ],
@@ -2405,10 +2405,10 @@
   "subtypes": [
    "Demon"
   ],
-  "oracle_text": "Greater Demon can't be the target of instant or sorcery spells.\nWhen Greater Demon enters the battlefield, you may Darken 1. If you do, target opponent Darkens 2. (To Darken, a player puts that many -1/-1 counters on a creature he or she controls.)",
+  "oracle_text": "Greater Demon can't be the target of instant or sorcery spells.\nWhen Greater Demon enters the battlefield, you may Darken 1. If you do, target opponent Darkens 2. (To Darken, a player distributes that many -1/-1 counters among creatures he or she controls.)",
   "power": "5",
   "toughness": "4",
-  "image": "https://mtg.design/i/zyzi94.jpg",
+  "image": "https://mtg.design/i/zyzi94.jpg?v=2",
   "colors": [
    "B",
    "R"
@@ -3279,8 +3279,8 @@
   "subtypes": [
    "Equipment"
   ],
-  "oracle_text": "Equipped creature gets +2/+0.\nWhenever equipped creature deals combat damage to a player, that player Darkens 2. (He or she puts two -1/-1 counters on a creature he or she controls.)\nEquip {2}",
-  "image": "https://mtg.design/i/rtaa71.jpg",
+  "oracle_text": "Equipped creature gets +2/+0.\nWhenever equipped creature deals combat damage to a player, that player Darkens 2. (He or she distributes two -1/-1 counters among creatures he or she controls.)\nEquip {2}",
+  "image": "https://mtg.design/i/rtaa71.jpg?v=2",
   "colors": [],
   "set": "did",
   "collector_number": "177",
