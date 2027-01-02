@@ -999,10 +999,10 @@
    "Human",
    "Archer"
   ],
-  "oracle_text": "Whenever another creature you control becomes blocked, you may have Expedition Archer deal 1 damage to target creature blocking it.",
+  "oracle_text": "Reach\nWhenever another creature you control becomes blocked, you may have Expedition Archer deal 1 damage to target creature blocking it.",
   "power": "2",
   "toughness": "2",
-  "image": "https://mtg.design/i/dwtg64.jpg",
+  "image": "https://mtg.design/i/dwtg64.jpg?v=2",
   "colors": [
    "B"
   ],
